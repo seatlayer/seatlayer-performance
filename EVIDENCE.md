@@ -1,6 +1,6 @@
 # SeatLayer evidence guide
 
-Reviewed 18 November 2026. Published by SeatLayer; these are first-party benchmarks, not an independent certification.
+Reviewed 16 December 2026. Published by SeatLayer; these are first-party benchmarks, not an independent certification.
 
 ## Product scope
 
@@ -29,6 +29,12 @@ See the [full product model](https://docs.seatlayer.io/start/product-model/) and
 
 Buyer links, partner operating access and read-only report links serve different jobs. Hosted buyer links use Hosted Ticketing; SDK integrations keep their own checkout. Partner-controlled pricing, commission settlement, resale and arbitrary suballocations are not included. Removing partner access does not automatically revoke previously issued buyer links.
 
+## What the 100,000-buyer result establishes
+
+The [15 December benchmark](results/2026-12-15/big-sale-benchmark.md) sent 100,000 buyers to one 36,000-seat event within 11 minutes, through the waiting line, on a separate SeatLayer environment that runs the same software as the live service. It measured joining, waiting, getting a turn, holding seats and ordering, with a forced restart during the sale and a check of every seat afterwards. A separate run without the line measured up to 400 seat requests a second on one event.
+
+The buyers were [created by a load tool](benchmarks/big-sale/README.md) from one location. Orders were free. The result does not cover payments, live seat updates to open pages, or a sell-out, and it is not a promise of the same times for every event.
+
 ## What the 200K result establishes
 
 The [15 September stadium benchmark](results/2026-09-15/stadium-scale-benchmark.md) measured chart readiness and scripted zoom/pan for 100,000-, 150,000- and 200,000-seat fixtures. At 200,000 seats the medians were 1.95 seconds chart-ready, 57.6 FPS zoom and 60.0 FPS pan.
@@ -38,14 +44,14 @@ Conditions: three runs per chart, local production build, desktop Chrome 152, 12
 These measurements do not establish:
 
 - full live-site page-load timing or network retrieval of the chart;
-- simultaneous buyer counts, payment throughput or event concurrency (the 18 September benchmark below measures buyer concurrency separately);
+- simultaneous buyer counts, payment throughput or event concurrency (the 15 December benchmark above and the 18 September benchmark below measure buyers separately);
 - identical performance on every device;
 - complete Designer authoring performance at the fixture size; or
 - a customer deployment, customer endorsement or maximum supported seat count.
 
 ## What the concurrency result establishes
 
-The [18 September 10,000-buyer benchmark](results/2026-09-18/concurrency-benchmark.md) sustained 10,000 simulated concurrent buyers with think time on one 12,000-seat event for a 120-second plateau, at 3,552.7 HTTP requests per second, with engine-side hold latency p99 of 9 ms, zero HTTP 5xx and a 0.0082% transport failure rate. A separate fan-out workload delivered all 400,000 expected hold updates to 10,000 connected viewers with ten concurrent writers. In that run the whole request took 2.3 s at p99 and 1.2 s at the median, against 9 ms at p99 inside the engine; at 5,000 buyers the whole request took 52 ms at p99. The load tool and the engine shared one workstation. The run files show the wait was outside the engine, but not whether the load tool or the local server runtime caused it. Neither figure is a service latency guarantee, and the deployed service has not yet been measured at this size. [What the run files show](results/2026-09-18/concurrency-benchmark.md#engine-time-and-whole-request-time).
+The [18 September 10,000-buyer benchmark](results/2026-09-18/concurrency-benchmark.md) sustained 10,000 simulated concurrent buyers with think time on one 12,000-seat event for a 120-second plateau, at 3,552.7 HTTP requests per second, with engine-side hold latency p99 of 9 ms, zero HTTP 5xx and a 0.0082% transport failure rate. A separate fan-out workload delivered all 400,000 expected hold updates to 10,000 connected viewers with ten concurrent writers. In that run the whole request took 2.3 s at p99 and 1.2 s at the median, against 9 ms at p99 inside the engine; at 5,000 buyers the whole request took 52 ms at p99. The load tool and the engine shared one workstation. The run files show the wait was outside the engine, but not whether the load tool or the local server runtime caused it. Neither figure is a service latency guarantee. [What the run files show](results/2026-09-18/concurrency-benchmark.md#engine-time-and-whole-request-time).
 
 The same report carries the earlier stages at 500, 2,000 and 5,000 simulated buyers on the same fixture, the full 100 to 10,000 viewer delivery table, and a deployed API read burst that completed all 1,240 reads successfully through 500 configured clients. It specifies its environments, run durations, excluded integrations and retained summaries. It does not establish a production checkout ceiling.
 

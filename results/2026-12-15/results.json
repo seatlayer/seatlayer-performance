@@ -1,0 +1,29 @@
+{
+ "schema": "seatlayer.big-sale-result.v1",
+ "date": "2026-12-15",
+ "title": "Full-scale benchmark: 100,000 buyers for one 36,000-seat event",
+ "kind": "full-scale benchmark on a SeatLayer environment separate from the live service, with buyers created by a load tool",
+ "claims": {
+  "buyers": 100000,
+  "arrived_within_minutes": 11,
+  "most_waiting_at_once": 72735,
+  "most_joins_per_second": 620.6,
+  "let_in": 27525,
+  "server_errors": 0,
+  "time_outs": 0,
+  "restarts_during_the_sale": 1,
+  "seats_sold_twice": 0,
+  "seat_requests_per_second_without_the_line": 400
+ },
+ "seat_request_time": {
+  "five_second_windows_after_the_first_20_seconds": 128,
+  "windows_with_95_percent_within_600_ms": 116,
+  "slowest_p95_ms_in_the_first_20_seconds": 1825,
+  "slowest_p95_ms_later": 1255
+ },
+ "report": "https://github.com/seatlayer/seatlayer-performance/blob/main/results/2026-12-15/big-sale-benchmark.md",
+ "raw_record_sha256": {
+  "with_line": "418a90e969ef13b8612d37c2e661453b32b036a0ef9b354e5e81cfaee6ba6aab",
+  "without_line": "b32416a3e680940b59e47ee8d4a3192537dca132feec0c17415aec2856bb5934"
+ }
+}

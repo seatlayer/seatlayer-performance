@@ -17,7 +17,7 @@ section, row and zone counts. The arena figures below belong to 1.0.0 and are
 not restated for it: the arena benchmark is **pending a re-run on fixture
 2.0.0**.
 
-Five measured runs per fixture were retained. The test used a local production
+Five measured runs per fixture were retained. The benchmark used a local production
 bundle, local seeded inventory, Chrome 152, a 1280 × 800 CSS-pixel viewport at
 DPR 1, and one visible desktop browser session. The host was a Mac15,6 with
 Apple M3 Pro and 18 GiB RAM on macOS 26.6.2.
@@ -61,7 +61,7 @@ Mean FPS is calculated per run and summarized with its minimum and median.
 The local status burst measures browser rendering after a synthetic status
 batch is applied. Subscription and network propagation are measured separately.
 
-## Test scope
+## Scope
 
 This browser benchmark measures renderer readiness and interaction frames after
 the local fixture has loaded. API and simultaneous-viewer capacity are measured

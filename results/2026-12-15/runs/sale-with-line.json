@@ -1,0 +1,4934 @@
+{
+ "schema": "seatlayer.big-sale-run.v1",
+ "opened_at": "2026-12-15T04:29:07Z",
+ "event_seats": 36000,
+ "row_seconds": 5,
+ "restart_seconds_from_opening": 115,
+ "notes": [
+  "people is null in rows where one part of the load tool reported late or twice.",
+  "Times are for the whole request, as the load tool measured them."
+ ],
+ "totals": {
+  "requests_answered": 972881,
+  "server_errors": 0,
+  "time_outs": 0,
+  "joined": 100000,
+  "let_in": 27525,
+  "seat_requests_held": 16603,
+  "seat_requests_already_taken": 857,
+  "orders_seen_by_the_test_tool": 1228,
+  "map_and_line_reads": 816846,
+  "reads_past_the_shared_copy": 904,
+  "resent_by_the_test_tool": 1546
+ },
+ "rows": [
+  {
+   "seconds_from_opening": -128,
+   "joins": 0,
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 0,
+   "people": null,
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -123,
+   "joins": 344,
+   "join_time": {
+    "half_within_ms": 357,
+    "p95_ms": 671,
+    "p99_ms": 787
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 17,
+   "people": {
+    "waiting": 344,
+    "choosing": null,
+    "not_arrived_yet": 99656
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -118,
+   "joins": 2803,
+   "join_time": {
+    "half_within_ms": 348,
+    "p95_ms": 657,
+    "p99_ms": 828
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 164,
+   "people": {
+    "waiting": 3147,
+    "choosing": null,
+    "not_arrived_yet": 96853
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -113,
+   "joins": 2924,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 412,
+    "p99_ms": 436
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 376,
+   "people": {
+    "waiting": 6071,
+    "choosing": null,
+    "not_arrived_yet": 93929
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -108,
+   "joins": 3103,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 412,
+    "p99_ms": 451
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 613,
+   "people": null,
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -103,
+   "joins": 2731,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 411,
+    "p99_ms": 427
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 765,
+   "people": null,
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -98,
+   "joins": 2915,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 411,
+    "p99_ms": 470
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 1220,
+   "people": {
+    "waiting": 14820,
+    "choosing": null,
+    "not_arrived_yet": 85180
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -93,
+   "joins": 2921,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 412,
+    "p99_ms": 428
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 1320,
+   "people": {
+    "waiting": 17741,
+    "choosing": null,
+    "not_arrived_yet": 82259
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -88,
+   "joins": 3094,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 410,
+    "p99_ms": 430
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 1680,
+   "people": null,
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -83,
+   "joins": 2920,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 412,
+    "p99_ms": 425
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 1650,
+   "people": {
+    "waiting": 23755,
+    "choosing": null,
+    "not_arrived_yet": 76245
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -78,
+   "joins": 2919,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 411,
+    "p99_ms": 426
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 2345,
+   "people": {
+    "waiting": 26674,
+    "choosing": null,
+    "not_arrived_yet": 73326
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -73,
+   "joins": 2916,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 410,
+    "p99_ms": 425
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 2426,
+   "people": {
+    "waiting": 29590,
+    "choosing": null,
+    "not_arrived_yet": 70410
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -68,
+   "joins": 2924,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 412,
+    "p99_ms": 429
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 2388,
+   "people": {
+    "waiting": 32514,
+    "choosing": null,
+    "not_arrived_yet": 67486
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -63,
+   "joins": 2903,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 411,
+    "p99_ms": 426
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 2741,
+   "people": {
+    "waiting": 35417,
+    "choosing": null,
+    "not_arrived_yet": 64583
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -58,
+   "joins": 2917,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 412,
+    "p99_ms": 461
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 3409,
+   "people": {
+    "waiting": 38334,
+    "choosing": null,
+    "not_arrived_yet": 61666
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -53,
+   "joins": 2931,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 412,
+    "p99_ms": 431
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 3129,
+   "people": {
+    "waiting": 41265,
+    "choosing": null,
+    "not_arrived_yet": 58735
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -48,
+   "joins": 2905,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 411,
+    "p99_ms": 428
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 3354,
+   "people": {
+    "waiting": 44170,
+    "choosing": null,
+    "not_arrived_yet": 55830
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -43,
+   "joins": 2926,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 411,
+    "p99_ms": 422
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 3399,
+   "people": {
+    "waiting": 47096,
+    "choosing": null,
+    "not_arrived_yet": 52904
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -38,
+   "joins": 2911,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 411,
+    "p99_ms": 430
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 4720,
+   "people": {
+    "waiting": 50007,
+    "choosing": null,
+    "not_arrived_yet": 49993
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -33,
+   "joins": 2913,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 411,
+    "p99_ms": 424
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 4113,
+   "people": {
+    "waiting": 52920,
+    "choosing": null,
+    "not_arrived_yet": 47080
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -28,
+   "joins": 2922,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 410,
+    "p99_ms": 420
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 4103,
+   "people": {
+    "waiting": 55842,
+    "choosing": null,
+    "not_arrived_yet": 44158
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -23,
+   "joins": 2918,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 410,
+    "p99_ms": 423
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 4620,
+   "people": {
+    "waiting": 58760,
+    "choosing": null,
+    "not_arrived_yet": 41240
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -18,
+   "joins": 2912,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 410,
+    "p99_ms": 424
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 5649,
+   "people": {
+    "waiting": 61672,
+    "choosing": null,
+    "not_arrived_yet": 38328
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -13,
+   "joins": 2916,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 411,
+    "p99_ms": 428
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 4754,
+   "people": {
+    "waiting": 64588,
+    "choosing": null,
+    "not_arrived_yet": 35412
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -8,
+   "joins": 2921,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 411,
+    "p99_ms": 423
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 5014,
+   "people": {
+    "waiting": 67509,
+    "choosing": null,
+    "not_arrived_yet": 32491
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": -3,
+   "joins": 2422,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 410,
+    "p99_ms": 423
+   },
+   "let_in": 0,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 5330,
+   "people": {
+    "waiting": 69931,
+    "choosing": null,
+    "not_arrived_yet": 30069
+   },
+   "seats_free_on_the_map": null
+  },
+  {
+   "seconds_from_opening": 2,
+   "joins": 206,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 411,
+    "p99_ms": 421
+   },
+   "let_in": 7,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 5060,
+   "people": {
+    "waiting": 70112,
+    "choosing": 25,
+    "not_arrived_yet": 29863
+   },
+   "seats_free_on_the_map": 36000
+  },
+  {
+   "seconds_from_opening": 7,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 342,
+    "p95_ms": 415,
+    "p99_ms": 432
+   },
+   "let_in": 125,
+   "seat_requests": {
+    "held": 0,
+    "already_taken": 0
+   },
+   "orders": 0,
+   "map_and_line_reads": 5337,
+   "people": {
+    "waiting": 70010,
+    "choosing": 245,
+    "not_arrived_yet": 29745
+   },
+   "seats_free_on_the_map": 36000
+  },
+  {
+   "seconds_from_opening": 12,
+   "joins": 121,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 408,
+    "p99_ms": 411
+   },
+   "let_in": 543,
+   "seat_requests": {
+    "held": 4,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 537,
+    "p95_ms": 1825,
+    "p99_ms": 1825
+   },
+   "orders": 0,
+   "map_and_line_reads": 6136,
+   "people": {
+    "waiting": 69460,
+    "choosing": 907,
+    "seats_in_cart": 4,
+    "left": 5,
+    "not_arrived_yet": 29624
+   },
+   "seats_free_on_the_map": 35978
+  },
+  {
+   "seconds_from_opening": 17,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 338,
+    "p95_ms": 415,
+    "p99_ms": 420
+   },
+   "let_in": 842,
+   "seat_requests": {
+    "held": 34,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 529,
+    "p95_ms": 1718,
+    "p99_ms": 1724
+   },
+   "orders": 0,
+   "map_and_line_reads": 7255,
+   "people": {
+    "waiting": 68470,
+    "choosing": 1955,
+    "seats_in_cart": 38,
+    "left": 31,
+    "not_arrived_yet": 29506
+   },
+   "seats_free_on_the_map": 35791
+  },
+  {
+   "seconds_from_opening": 22,
+   "joins": 121,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 412,
+    "p99_ms": 423
+   },
+   "let_in": 826,
+   "seat_requests": {
+    "held": 142,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 511,
+    "p95_ms": 620,
+    "p99_ms": 1305
+   },
+   "orders": 0,
+   "map_and_line_reads": 8574,
+   "people": {
+    "waiting": 68097,
+    "choosing": 2225,
+    "seats_in_cart": 180,
+    "left": 113,
+    "not_arrived_yet": 29385
+   },
+   "seats_free_on_the_map": 35241
+  },
+  {
+   "seconds_from_opening": 27,
+   "joins": 115,
+   "join_time": {
+    "half_within_ms": 339,
+    "p95_ms": 414,
+    "p99_ms": 423
+   },
+   "let_in": 597,
+   "seat_requests": {
+    "held": 229,
+    "already_taken": 6
+   },
+   "seat_request_time": {
+    "half_within_ms": 505,
+    "p95_ms": 627,
+    "p99_ms": 661
+   },
+   "orders": 0,
+   "map_and_line_reads": 8531,
+   "people": {
+    "waiting": 67548,
+    "choosing": 2475,
+    "seats_in_cart": 409,
+    "left": 298,
+    "not_arrived_yet": 29270
+   },
+   "seats_free_on_the_map": 34594
+  },
+  {
+   "seconds_from_opening": 32,
+   "joins": 121,
+   "join_time": {
+    "half_within_ms": 334,
+    "p95_ms": 414,
+    "p99_ms": 418
+   },
+   "let_in": 686,
+   "seat_requests": {
+    "held": 301,
+    "already_taken": 6
+   },
+   "seat_request_time": {
+    "half_within_ms": 319,
+    "p95_ms": 631,
+    "p99_ms": 685
+   },
+   "orders": 0,
+   "map_and_line_reads": 8041,
+   "people": {
+    "waiting": 67134,
+    "choosing": 2514,
+    "seats_in_cart": 710,
+    "left": 493,
+    "not_arrived_yet": 29149
+   },
+   "seats_free_on_the_map": 33826
+  },
+  {
+   "seconds_from_opening": 37,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 338,
+    "p95_ms": 417,
+    "p99_ms": 454
+   },
+   "let_in": 598,
+   "seat_requests": {
+    "held": 393,
+    "already_taken": 10
+   },
+   "seat_request_time": {
+    "half_within_ms": 303,
+    "p95_ms": 610,
+    "p99_ms": 697
+   },
+   "orders": 0,
+   "map_and_line_reads": 10318,
+   "people": {
+    "waiting": 66569,
+    "choosing": 2574,
+    "seats_in_cart": 1103,
+    "left": 723,
+    "not_arrived_yet": 29031
+   },
+   "seats_free_on_the_map": 32749
+  },
+  {
+   "seconds_from_opening": 42,
+   "joins": 121,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 408,
+    "p99_ms": 426
+   },
+   "let_in": 421,
+   "seat_requests": {
+    "held": 419,
+    "already_taken": 6
+   },
+   "seat_request_time": {
+    "half_within_ms": 299,
+    "p95_ms": 602,
+    "p99_ms": 672
+   },
+   "orders": 5,
+   "order_time": {
+    "half_within_ms": 748,
+    "p95_ms": 764,
+    "p99_ms": 764
+   },
+   "map_and_line_reads": 7936,
+   "people": {
+    "waiting": 66373,
+    "choosing": 2200,
+    "seats_in_cart": 1517,
+    "ordered": 5,
+    "left": 995,
+    "not_arrived_yet": 28910
+   },
+   "seats_free_on_the_map": 31766
+  },
+  {
+   "seconds_from_opening": 47,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 339,
+    "p95_ms": 414,
+    "p99_ms": 431
+   },
+   "let_in": 432,
+   "seat_requests": {
+    "held": 390,
+    "already_taken": 17
+   },
+   "seat_request_time": {
+    "half_within_ms": 300,
+    "p95_ms": 575,
+    "p99_ms": 645
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 760,
+    "p95_ms": 990,
+    "p99_ms": 990
+   },
+   "map_and_line_reads": 9428,
+   "people": {
+    "waiting": 65945,
+    "choosing": 2082,
+    "seats_in_cart": 1897,
+    "ordered": 15,
+    "left": 1269,
+    "not_arrived_yet": 28792
+   },
+   "seats_free_on_the_map": 31009
+  },
+  {
+   "seconds_from_opening": 52,
+   "joins": 117,
+   "join_time": {
+    "half_within_ms": 339,
+    "p95_ms": 419,
+    "p99_ms": 449
+   },
+   "let_in": 437,
+   "seat_requests": {
+    "held": 342,
+    "already_taken": 9
+   },
+   "seat_request_time": {
+    "half_within_ms": 298,
+    "p95_ms": 568,
+    "p99_ms": 669
+   },
+   "orders": 6,
+   "order_time": {
+    "half_within_ms": 670,
+    "p95_ms": 713,
+    "p99_ms": 713
+   },
+   "map_and_line_reads": 7034,
+   "people": {
+    "waiting": 65651,
+    "choosing": 1908,
+    "seats_in_cart": 2233,
+    "ordered": 21,
+    "left": 1512,
+    "not_arrived_yet": 28675
+   },
+   "seats_free_on_the_map": 30184
+  },
+  {
+   "seconds_from_opening": 57,
+   "joins": 122,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 429,
+    "p99_ms": 460
+   },
+   "let_in": 396,
+   "seat_requests": {
+    "held": 299,
+    "already_taken": 10
+   },
+   "seat_request_time": {
+    "half_within_ms": 299,
+    "p95_ms": 579,
+    "p99_ms": 648
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 727,
+    "p95_ms": 761,
+    "p99_ms": 761
+   },
+   "map_and_line_reads": 8934,
+   "people": {
+    "waiting": 65162,
+    "choosing": 1983,
+    "seats_in_cart": 2518,
+    "ordered": 31,
+    "left": 1753,
+    "not_arrived_yet": 28553
+   },
+   "seats_free_on_the_map": 29554
+  },
+  {
+   "seconds_from_opening": 62,
+   "joins": 116,
+   "join_time": {
+    "half_within_ms": 342,
+    "p95_ms": 415,
+    "p99_ms": 453
+   },
+   "let_in": 550,
+   "seat_requests": {
+    "held": 296,
+    "already_taken": 11
+   },
+   "seat_request_time": {
+    "half_within_ms": 301,
+    "p95_ms": 607,
+    "p99_ms": 676
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 734,
+    "p95_ms": 784,
+    "p99_ms": 784
+   },
+   "map_and_line_reads": 6071,
+   "people": {
+    "waiting": 64957,
+    "choosing": 1792,
+    "seats_in_cart": 2801,
+    "ordered": 41,
+    "left": 1972,
+    "not_arrived_yet": 28437
+   },
+   "seats_free_on_the_map": 28741
+  },
+  {
+   "seconds_from_opening": 67,
+   "joins": 115,
+   "join_time": {
+    "half_within_ms": 345,
+    "p95_ms": 422,
+    "p99_ms": 580
+   },
+   "let_in": 510,
+   "seat_requests": {
+    "held": 277,
+    "already_taken": 7
+   },
+   "seat_request_time": {
+    "half_within_ms": 301,
+    "p95_ms": 568,
+    "p99_ms": 706
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 695,
+    "p95_ms": 780,
+    "p99_ms": 780
+   },
+   "map_and_line_reads": 6284,
+   "people": null,
+   "seats_free_on_the_map": 28180
+  },
+  {
+   "seconds_from_opening": 72,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 344,
+    "p95_ms": 435,
+    "p99_ms": 461
+   },
+   "let_in": 473,
+   "seat_requests": {
+    "held": 262,
+    "already_taken": 8
+   },
+   "seat_request_time": {
+    "half_within_ms": 298,
+    "p95_ms": 385,
+    "p99_ms": 717
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 681,
+    "p95_ms": 835,
+    "p99_ms": 835
+   },
+   "map_and_line_reads": 8888,
+   "people": {
+    "waiting": 64071,
+    "choosing": 2009,
+    "seats_in_cart": 3306,
+    "ordered": 61,
+    "left": 2349,
+    "not_arrived_yet": 28204
+   },
+   "seats_free_on_the_map": 27603
+  },
+  {
+   "seconds_from_opening": 77,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 341,
+    "p95_ms": 416,
+    "p99_ms": 445
+   },
+   "let_in": 564,
+   "seat_requests": {
+    "held": 292,
+    "already_taken": 11
+   },
+   "seat_request_time": {
+    "half_within_ms": 303,
+    "p95_ms": 501,
+    "p99_ms": 676
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 720,
+    "p95_ms": 756,
+    "p99_ms": 756
+   },
+   "map_and_line_reads": 6502,
+   "people": {
+    "waiting": 63795,
+    "choosing": 1952,
+    "seats_in_cart": 3580,
+    "ordered": 70,
+    "left": 2519,
+    "not_arrived_yet": 28084
+   },
+   "seats_free_on_the_map": 26822
+  },
+  {
+   "seconds_from_opening": 82,
+   "joins": 117,
+   "join_time": {
+    "half_within_ms": 345,
+    "p95_ms": 498,
+    "p99_ms": 624
+   },
+   "let_in": 550,
+   "seat_requests": {
+    "held": 277,
+    "already_taken": 10
+   },
+   "seat_request_time": {
+    "half_within_ms": 304,
+    "p95_ms": 511,
+    "p99_ms": 785
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 728,
+    "p95_ms": 953,
+    "p99_ms": 953
+   },
+   "map_and_line_reads": 9219,
+   "people": {
+    "waiting": 63124,
+    "choosing": 2278,
+    "seats_in_cart": 3839,
+    "ordered": 80,
+    "left": 2712,
+    "not_arrived_yet": 27967
+   },
+   "seats_free_on_the_map": 26199
+  },
+  {
+   "seconds_from_opening": 87,
+   "joins": 119,
+   "join_time": {
+    "half_within_ms": 367,
+    "p95_ms": 479,
+    "p99_ms": 507
+   },
+   "let_in": 574,
+   "seat_requests": {
+    "held": 323,
+    "already_taken": 11
+   },
+   "seat_request_time": {
+    "half_within_ms": 312,
+    "p95_ms": 524,
+    "p99_ms": 644
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 717,
+    "p95_ms": 896,
+    "p99_ms": 896
+   },
+   "map_and_line_reads": 6861,
+   "people": {
+    "waiting": 62857,
+    "choosing": 2140,
+    "seats_in_cart": 4137,
+    "ordered": 92,
+    "left": 2926,
+    "not_arrived_yet": 27848
+   },
+   "seats_free_on_the_map": 25467
+  },
+  {
+   "seconds_from_opening": 92,
+   "joins": 113,
+   "join_time": {
+    "half_within_ms": 346,
+    "p95_ms": 442,
+    "p99_ms": 529
+   },
+   "let_in": 530,
+   "seat_requests": {
+    "held": 317,
+    "already_taken": 11
+   },
+   "seat_request_time": {
+    "half_within_ms": 302,
+    "p95_ms": 405,
+    "p99_ms": 654
+   },
+   "orders": 5,
+   "order_time": {
+    "half_within_ms": 702,
+    "p95_ms": 764,
+    "p99_ms": 764
+   },
+   "map_and_line_reads": 5881,
+   "people": null,
+   "seats_free_on_the_map": 24546
+  },
+  {
+   "seconds_from_opening": 97,
+   "joins": 126,
+   "join_time": {
+    "half_within_ms": 353,
+    "p95_ms": 508,
+    "p99_ms": 547
+   },
+   "let_in": 458,
+   "seat_requests": {
+    "held": 359,
+    "already_taken": 15
+   },
+   "seat_request_time": {
+    "half_within_ms": 310,
+    "p95_ms": 491,
+    "p99_ms": 618
+   },
+   "orders": 13,
+   "order_time": {
+    "half_within_ms": 718,
+    "p95_ms": 743,
+    "p99_ms": 743
+   },
+   "map_and_line_reads": 9741,
+   "people": null,
+   "seats_free_on_the_map": 23890
+  },
+  {
+   "seconds_from_opening": 102,
+   "joins": 113,
+   "join_time": {
+    "half_within_ms": 351,
+    "p95_ms": 477,
+    "p99_ms": 514
+   },
+   "let_in": 455,
+   "seat_requests": {
+    "held": 293,
+    "already_taken": 11
+   },
+   "seat_request_time": {
+    "half_within_ms": 308,
+    "p95_ms": 460,
+    "p99_ms": 651
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 693,
+    "p95_ms": 799,
+    "p99_ms": 799
+   },
+   "map_and_line_reads": 5876,
+   "people": null,
+   "seats_free_on_the_map": 23222
+  },
+  {
+   "seconds_from_opening": 107,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 358,
+    "p95_ms": 530,
+    "p99_ms": 606
+   },
+   "let_in": 500,
+   "seat_requests": {
+    "held": 328,
+    "already_taken": 12
+   },
+   "seat_request_time": {
+    "half_within_ms": 318,
+    "p95_ms": 501,
+    "p99_ms": 575
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 698,
+    "p95_ms": 897,
+    "p99_ms": 897
+   },
+   "map_and_line_reads": 8507,
+   "people": {
+    "waiting": 61303,
+    "choosing": 2038,
+    "seats_in_cart": 5304,
+    "ordered": 127,
+    "left": 3852,
+    "not_arrived_yet": 27376
+   },
+   "seats_free_on_the_map": 22477
+  },
+  {
+   "seconds_from_opening": 112,
+   "joins": 116,
+   "join_time": {
+    "half_within_ms": 392,
+    "p95_ms": 525,
+    "p99_ms": 591
+   },
+   "let_in": 484,
+   "seat_requests": {
+    "held": 310,
+    "already_taken": 17
+   },
+   "seat_request_time": {
+    "half_within_ms": 321,
+    "p95_ms": 495,
+    "p99_ms": 642
+   },
+   "orders": 13,
+   "order_time": {
+    "half_within_ms": 734,
+    "p95_ms": 989,
+    "p99_ms": 989
+   },
+   "map_and_line_reads": 6073,
+   "people": {
+    "waiting": 61000,
+    "choosing": 1947,
+    "seats_in_cart": 5610,
+    "ordered": 140,
+    "left": 4043,
+    "not_arrived_yet": 27260
+   },
+   "seats_free_on_the_map": 21828
+  },
+  {
+   "seconds_from_opening": 117,
+   "joins": 119,
+   "join_time": {
+    "half_within_ms": 367,
+    "p95_ms": 520,
+    "p99_ms": 555
+   },
+   "let_in": 563,
+   "seat_requests": {
+    "held": 309,
+    "already_taken": 8
+   },
+   "seat_request_time": {
+    "half_within_ms": 317,
+    "p95_ms": 505,
+    "p99_ms": 787
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 754,
+    "p95_ms": 875,
+    "p99_ms": 875
+   },
+   "map_and_line_reads": 7499,
+   "people": {
+    "waiting": 60589,
+    "choosing": 1952,
+    "seats_in_cart": 5904,
+    "ordered": 150,
+    "left": 4264,
+    "not_arrived_yet": 27141
+   },
+   "seats_free_on_the_map": 21158
+  },
+  {
+   "seconds_from_opening": 122,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 364,
+    "p95_ms": 511,
+    "p99_ms": 516
+   },
+   "let_in": 477,
+   "seat_requests": {
+    "held": 322,
+    "already_taken": 22
+   },
+   "seat_request_time": {
+    "half_within_ms": 323,
+    "p95_ms": 867,
+    "p99_ms": 1201
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 719,
+    "p95_ms": 1325,
+    "p99_ms": 1325
+   },
+   "map_and_line_reads": 6998,
+   "people": {
+    "waiting": 60147,
+    "choosing": 1983,
+    "seats_in_cart": 6170,
+    "ordered": 160,
+    "left": 4519,
+    "not_arrived_yet": 27021
+   },
+   "seats_free_on_the_map": 20466
+  },
+  {
+   "seconds_from_opening": 127,
+   "joins": 121,
+   "join_time": {
+    "half_within_ms": 369,
+    "p95_ms": 497,
+    "p99_ms": 623
+   },
+   "let_in": 494,
+   "seat_requests": {
+    "held": 294,
+    "already_taken": 17
+   },
+   "seat_request_time": {
+    "half_within_ms": 321,
+    "p95_ms": 493,
+    "p99_ms": 597
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 722,
+    "p95_ms": 788,
+    "p99_ms": 788
+   },
+   "map_and_line_reads": 6018,
+   "people": {
+    "waiting": 59924,
+    "choosing": 1831,
+    "seats_in_cart": 6423,
+    "ordered": 171,
+    "left": 4751,
+    "not_arrived_yet": 26900
+   },
+   "seats_free_on_the_map": 19877
+  },
+  {
+   "seconds_from_opening": 132,
+   "joins": 121,
+   "join_time": {
+    "half_within_ms": 386,
+    "p95_ms": 519,
+    "p99_ms": 608
+   },
+   "let_in": 393,
+   "seat_requests": {
+    "held": 315,
+    "already_taken": 16
+   },
+   "seat_request_time": {
+    "half_within_ms": 313,
+    "p95_ms": 468,
+    "p99_ms": 558
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 703,
+    "p95_ms": 784,
+    "p99_ms": 784
+   },
+   "map_and_line_reads": 8380,
+   "people": {
+    "waiting": 59410,
+    "choosing": 1965,
+    "seats_in_cart": 6702,
+    "ordered": 179,
+    "left": 4965,
+    "not_arrived_yet": 26779
+   },
+   "seats_free_on_the_map": 19031
+  },
+  {
+   "seconds_from_opening": 137,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 382,
+    "p95_ms": 484,
+    "p99_ms": 557
+   },
+   "let_in": 599,
+   "seat_requests": {
+    "held": 311,
+    "already_taken": 14
+   },
+   "seat_request_time": {
+    "half_within_ms": 313,
+    "p95_ms": 433,
+    "p99_ms": 692
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 693,
+    "p95_ms": 785,
+    "p99_ms": 785
+   },
+   "map_and_line_reads": 7121,
+   "people": {
+    "waiting": 58960,
+    "choosing": 2075,
+    "seats_in_cart": 6978,
+    "ordered": 190,
+    "left": 5136,
+    "not_arrived_yet": 26661
+   },
+   "seats_free_on_the_map": 18415
+  },
+  {
+   "seconds_from_opening": 142,
+   "joins": 119,
+   "join_time": {
+    "half_within_ms": 398,
+    "p95_ms": 540,
+    "p99_ms": 929
+   },
+   "let_in": 514,
+   "seat_requests": {
+    "held": 300,
+    "already_taken": 20
+   },
+   "seat_request_time": {
+    "half_within_ms": 340,
+    "p95_ms": 532,
+    "p99_ms": 658
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 729,
+    "p95_ms": 867,
+    "p99_ms": 867
+   },
+   "map_and_line_reads": 5947,
+   "people": {
+    "waiting": 58727,
+    "choosing": 1944,
+    "seats_in_cart": 7238,
+    "ordered": 198,
+    "left": 5351,
+    "not_arrived_yet": 26542
+   },
+   "seats_free_on_the_map": 17705
+  },
+  {
+   "seconds_from_opening": 147,
+   "joins": 119,
+   "join_time": {
+    "half_within_ms": 396,
+    "p95_ms": 554,
+    "p99_ms": 608
+   },
+   "let_in": 607,
+   "seat_requests": {
+    "held": 314,
+    "already_taken": 13
+   },
+   "seat_request_time": {
+    "half_within_ms": 328,
+    "p95_ms": 538,
+    "p99_ms": 634
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 762,
+    "p95_ms": 901,
+    "p99_ms": 901
+   },
+   "map_and_line_reads": 7787,
+   "people": {
+    "waiting": 58179,
+    "choosing": 2093,
+    "seats_in_cart": 7515,
+    "ordered": 209,
+    "left": 5581,
+    "not_arrived_yet": 26423
+   },
+   "seats_free_on_the_map": 17079
+  },
+  {
+   "seconds_from_opening": 152,
+   "joins": 121,
+   "join_time": {
+    "half_within_ms": 381,
+    "p95_ms": 474,
+    "p99_ms": 606
+   },
+   "let_in": 500,
+   "seat_requests": {
+    "held": 303,
+    "already_taken": 17
+   },
+   "seat_request_time": {
+    "half_within_ms": 311,
+    "p95_ms": 486,
+    "p99_ms": 671
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 707,
+    "p95_ms": 786,
+    "p99_ms": 786
+   },
+   "map_and_line_reads": 6581,
+   "people": {
+    "waiting": 57837,
+    "choosing": 2049,
+    "seats_in_cart": 7780,
+    "ordered": 220,
+    "left": 5812,
+    "not_arrived_yet": 26302
+   },
+   "seats_free_on_the_map": 16502
+  },
+  {
+   "seconds_from_opening": 157,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 404,
+    "p95_ms": 527,
+    "p99_ms": 631
+   },
+   "let_in": 476,
+   "seat_requests": {
+    "held": 291,
+    "already_taken": 19
+   },
+   "seat_request_time": {
+    "half_within_ms": 347,
+    "p95_ms": 553,
+    "p99_ms": 701
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 723,
+    "p95_ms": 944,
+    "p99_ms": 944
+   },
+   "map_and_line_reads": 6911,
+   "people": {
+    "waiting": 57533,
+    "choosing": 1961,
+    "seats_in_cart": 8032,
+    "ordered": 229,
+    "left": 6061,
+    "not_arrived_yet": 26184
+   },
+   "seats_free_on_the_map": 15817
+  },
+  {
+   "seconds_from_opening": 162,
+   "joins": 115,
+   "join_time": {
+    "half_within_ms": 374,
+    "p95_ms": 521,
+    "p99_ms": 609
+   },
+   "let_in": 474,
+   "seat_requests": {
+    "held": 308,
+    "already_taken": 20
+   },
+   "seat_request_time": {
+    "half_within_ms": 326,
+    "p95_ms": 470,
+    "p99_ms": 627
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 719,
+    "p95_ms": 853,
+    "p99_ms": 853
+   },
+   "map_and_line_reads": 7316,
+   "people": null,
+   "seats_free_on_the_map": 15562
+  },
+  {
+   "seconds_from_opening": 167,
+   "joins": 116,
+   "join_time": {
+    "half_within_ms": 380,
+    "p95_ms": 514,
+    "p99_ms": 537
+   },
+   "let_in": 534,
+   "seat_requests": {
+    "held": 336,
+    "already_taken": 27
+   },
+   "seat_request_time": {
+    "half_within_ms": 317,
+    "p95_ms": 445,
+    "p99_ms": 496
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 705,
+    "p95_ms": 1014,
+    "p99_ms": 1014
+   },
+   "map_and_line_reads": 6424,
+   "people": {
+    "waiting": 56707,
+    "choosing": 1974,
+    "seats_in_cart": 8595,
+    "ordered": 250,
+    "left": 6521,
+    "not_arrived_yet": 25953
+   },
+   "seats_free_on_the_map": 14940
+  },
+  {
+   "seconds_from_opening": 172,
+   "joins": 128,
+   "join_time": {
+    "half_within_ms": 377,
+    "p95_ms": 791,
+    "p99_ms": 1124
+   },
+   "let_in": 457,
+   "seat_requests": {
+    "held": 338,
+    "already_taken": 18
+   },
+   "seat_request_time": {
+    "half_within_ms": 316,
+    "p95_ms": 976,
+    "p99_ms": 1168
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 751,
+    "p95_ms": 834,
+    "p99_ms": 834
+   },
+   "map_and_line_reads": 7698,
+   "people": null,
+   "seats_free_on_the_map": 13635
+  },
+  {
+   "seconds_from_opening": 177,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 362,
+    "p95_ms": 522,
+    "p99_ms": 545
+   },
+   "let_in": 541,
+   "seat_requests": {
+    "held": 307,
+    "already_taken": 28
+   },
+   "seat_request_time": {
+    "half_within_ms": 310,
+    "p95_ms": 454,
+    "p99_ms": 559
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 700,
+    "p95_ms": 773,
+    "p99_ms": 773
+   },
+   "map_and_line_reads": 6641,
+   "people": {
+    "waiting": 55881,
+    "choosing": 1987,
+    "seats_in_cart": 9161,
+    "ordered": 270,
+    "left": 6994,
+    "not_arrived_yet": 25707
+   },
+   "seats_free_on_the_map": 13075
+  },
+  {
+   "seconds_from_opening": 182,
+   "joins": 112,
+   "join_time": {
+    "half_within_ms": 353,
+    "p95_ms": 479,
+    "p99_ms": 512
+   },
+   "let_in": 481,
+   "seat_requests": {
+    "held": 279,
+    "already_taken": 15
+   },
+   "seat_request_time": {
+    "half_within_ms": 309,
+    "p95_ms": 444,
+    "p99_ms": 640
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 682,
+    "p95_ms": 727,
+    "p99_ms": 727
+   },
+   "map_and_line_reads": 5672,
+   "people": null,
+   "seats_free_on_the_map": 12826
+  },
+  {
+   "seconds_from_opening": 187,
+   "joins": 129,
+   "join_time": {
+    "half_within_ms": 356,
+    "p95_ms": 461,
+    "p99_ms": 516
+   },
+   "let_in": 503,
+   "seat_requests": {
+    "held": 304,
+    "already_taken": 18
+   },
+   "seat_request_time": {
+    "half_within_ms": 311,
+    "p95_ms": 418,
+    "p99_ms": 545
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 715,
+    "p95_ms": 810,
+    "p99_ms": 810
+   },
+   "map_and_line_reads": 8544,
+   "people": null,
+   "seats_free_on_the_map": 11752
+  },
+  {
+   "seconds_from_opening": 192,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 361,
+    "p95_ms": 467,
+    "p99_ms": 551
+   },
+   "let_in": 597,
+   "seat_requests": {
+    "held": 309,
+    "already_taken": 15
+   },
+   "seat_request_time": {
+    "half_within_ms": 306,
+    "p95_ms": 394,
+    "p99_ms": 600
+   },
+   "orders": 13,
+   "order_time": {
+    "half_within_ms": 687,
+    "p95_ms": 746,
+    "p99_ms": 746
+   },
+   "map_and_line_reads": 6330,
+   "people": {
+    "waiting": 54770,
+    "choosing": 1957,
+    "seats_in_cart": 9922,
+    "ordered": 301,
+    "left": 7702,
+    "not_arrived_yet": 25348
+   },
+   "seats_free_on_the_map": 11155
+  },
+  {
+   "seconds_from_opening": 197,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 357,
+    "p95_ms": 471,
+    "p99_ms": 487
+   },
+   "let_in": 466,
+   "seat_requests": {
+    "held": 299,
+    "already_taken": 17
+   },
+   "seat_request_time": {
+    "half_within_ms": 307,
+    "p95_ms": 417,
+    "p99_ms": 457
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 715,
+    "p95_ms": 729,
+    "p99_ms": 729
+   },
+   "map_and_line_reads": 8195,
+   "people": {
+    "waiting": 54286,
+    "choosing": 2068,
+    "seats_in_cart": 10175,
+    "ordered": 309,
+    "left": 7934,
+    "not_arrived_yet": 25228
+   },
+   "seats_free_on_the_map": 10603
+  },
+  {
+   "seconds_from_opening": 202,
+   "joins": 117,
+   "join_time": {
+    "half_within_ms": 371,
+    "p95_ms": 472,
+    "p99_ms": 494
+   },
+   "let_in": 544,
+   "seat_requests": {
+    "held": 298,
+    "already_taken": 27
+   },
+   "seat_request_time": {
+    "half_within_ms": 301,
+    "p95_ms": 403,
+    "p99_ms": 459
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 725,
+    "p95_ms": 791,
+    "p99_ms": 791
+   },
+   "map_and_line_reads": 5883,
+   "people": {
+    "waiting": 53956,
+    "choosing": 2023,
+    "seats_in_cart": 10426,
+    "ordered": 320,
+    "left": 8164,
+    "not_arrived_yet": 25111
+   },
+   "seats_free_on_the_map": 9872
+  },
+  {
+   "seconds_from_opening": 207,
+   "joins": 123,
+   "join_time": {
+    "half_within_ms": 341,
+    "p95_ms": 423,
+    "p99_ms": 472
+   },
+   "let_in": 540,
+   "seat_requests": {
+    "held": 295,
+    "already_taken": 18
+   },
+   "seat_request_time": {
+    "half_within_ms": 299,
+    "p95_ms": 370,
+    "p99_ms": 628
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 697,
+    "p95_ms": 761,
+    "p99_ms": 761
+   },
+   "map_and_line_reads": 8618,
+   "people": {
+    "waiting": 53426,
+    "choosing": 2174,
+    "seats_in_cart": 10675,
+    "ordered": 331,
+    "left": 8406,
+    "not_arrived_yet": 24988
+   },
+   "seats_free_on_the_map": 9302
+  },
+  {
+   "seconds_from_opening": 212,
+   "joins": 117,
+   "join_time": {
+    "half_within_ms": 338,
+    "p95_ms": 421,
+    "p99_ms": 427
+   },
+   "let_in": 466,
+   "seat_requests": {
+    "held": 312,
+    "already_taken": 29
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 338,
+    "p99_ms": 384
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 691,
+    "p95_ms": 759,
+    "p99_ms": 759
+   },
+   "map_and_line_reads": 6219,
+   "people": {
+    "waiting": 53197,
+    "choosing": 2003,
+    "seats_in_cart": 10948,
+    "ordered": 339,
+    "left": 8642,
+    "not_arrived_yet": 24871
+   },
+   "seats_free_on_the_map": 8646
+  },
+  {
+   "seconds_from_opening": 217,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 342,
+    "p95_ms": 458,
+    "p99_ms": 512
+   },
+   "let_in": 403,
+   "seat_requests": {
+    "held": 305,
+    "already_taken": 26
+   },
+   "seat_request_time": {
+    "half_within_ms": 297,
+    "p95_ms": 382,
+    "p99_ms": 443
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 687,
+    "p95_ms": 780,
+    "p99_ms": 780
+   },
+   "map_and_line_reads": 7923,
+   "people": {
+    "waiting": 52952,
+    "choosing": 1821,
+    "seats_in_cart": 11212,
+    "ordered": 350,
+    "left": 8914,
+    "not_arrived_yet": 24751
+   },
+   "seats_free_on_the_map": 7923
+  },
+  {
+   "seconds_from_opening": 222,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 334,
+    "p95_ms": 405,
+    "p99_ms": 491
+   },
+   "let_in": 243,
+   "seat_requests": {
+    "held": 302,
+    "already_taken": 25
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 343,
+    "p99_ms": 620
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 672,
+    "p95_ms": 696,
+    "p99_ms": 696
+   },
+   "map_and_line_reads": 5737,
+   "people": {
+    "waiting": 52863,
+    "choosing": 1528,
+    "seats_in_cart": 11465,
+    "ordered": 358,
+    "left": 9153,
+    "not_arrived_yet": 24633
+   },
+   "seats_free_on_the_map": 7438
+  },
+  {
+   "seconds_from_opening": 227,
+   "joins": 119,
+   "join_time": {
+    "half_within_ms": 339,
+    "p95_ms": 416,
+    "p99_ms": 433
+   },
+   "let_in": 257,
+   "seat_requests": {
+    "held": 291,
+    "already_taken": 31
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 341,
+    "p99_ms": 409
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 685,
+    "p95_ms": 721,
+    "p99_ms": 721
+   },
+   "map_and_line_reads": 7186,
+   "people": {
+    "waiting": 52688,
+    "choosing": 1360,
+    "seats_in_cart": 11717,
+    "ordered": 368,
+    "left": 9353,
+    "not_arrived_yet": 24514
+   },
+   "seats_free_on_the_map": 6751
+  },
+  {
+   "seconds_from_opening": 232,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 414,
+    "p99_ms": 421
+   },
+   "let_in": 189,
+   "seat_requests": {
+    "held": 268,
+    "already_taken": 26
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 340,
+    "p99_ms": 537
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 676,
+    "p95_ms": 744,
+    "p99_ms": 744
+   },
+   "map_and_line_reads": 4688,
+   "people": {
+    "waiting": 52657,
+    "choosing": 1069,
+    "seats_in_cart": 11940,
+    "ordered": 380,
+    "left": 9560,
+    "not_arrived_yet": 24394
+   },
+   "seats_free_on_the_map": 6272
+  },
+  {
+   "seconds_from_opening": 237,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 411,
+    "p99_ms": 419
+   },
+   "let_in": 175,
+   "seat_requests": {
+    "held": 195,
+    "already_taken": 12
+   },
+   "seat_request_time": {
+    "half_within_ms": 296,
+    "p95_ms": 332,
+    "p99_ms": 354
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 680,
+    "p95_ms": 779,
+    "p99_ms": 779
+   },
+   "map_and_line_reads": 4447,
+   "people": {
+    "waiting": 52644,
+    "choosing": 870,
+    "seats_in_cart": 12102,
+    "ordered": 389,
+    "left": 9719,
+    "not_arrived_yet": 24276
+   },
+   "seats_free_on_the_map": 5907
+  },
+  {
+   "seconds_from_opening": 242,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 411,
+    "p99_ms": 419
+   },
+   "let_in": 181,
+   "seat_requests": {
+    "held": 179,
+    "already_taken": 13
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 318,
+    "p99_ms": 649
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 674,
+    "p95_ms": 800,
+    "p99_ms": 800
+   },
+   "map_and_line_reads": 6284,
+   "people": {
+    "waiting": 52547,
+    "choosing": 801,
+    "seats_in_cart": 12238,
+    "ordered": 400,
+    "left": 9858,
+    "not_arrived_yet": 24156
+   },
+   "seats_free_on_the_map": 5593
+  },
+  {
+   "seconds_from_opening": 247,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 412,
+    "p99_ms": 418
+   },
+   "let_in": 166,
+   "seat_requests": {
+    "held": 155,
+    "already_taken": 11
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 318,
+    "p99_ms": 512
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 656,
+    "p95_ms": 723,
+    "p99_ms": 723
+   },
+   "map_and_line_reads": 3967,
+   "people": {
+    "waiting": 52542,
+    "choosing": 680,
+    "seats_in_cart": 12350,
+    "ordered": 411,
+    "left": 9979,
+    "not_arrived_yet": 24038
+   },
+   "seats_free_on_the_map": 5309
+  },
+  {
+   "seconds_from_opening": 252,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 340,
+    "p95_ms": 414,
+    "p99_ms": 422
+   },
+   "let_in": 114,
+   "seat_requests": {
+    "held": 133,
+    "already_taken": 8
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 314,
+    "p99_ms": 344
+   },
+   "orders": 7,
+   "order_time": {
+    "half_within_ms": 672,
+    "p95_ms": 751,
+    "p99_ms": 751
+   },
+   "map_and_line_reads": 6151,
+   "people": {
+    "waiting": 52499,
+    "choosing": 623,
+    "seats_in_cart": 12445,
+    "ordered": 418,
+    "left": 10097,
+    "not_arrived_yet": 23918
+   },
+   "seats_free_on_the_map": 5135
+  },
+  {
+   "seconds_from_opening": 257,
+   "joins": 119,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 410,
+    "p99_ms": 423
+   },
+   "let_in": 138,
+   "seat_requests": {
+    "held": 93,
+    "already_taken": 9
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 317,
+    "p99_ms": 357
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 685,
+    "p95_ms": 756,
+    "p99_ms": 756
+   },
+   "map_and_line_reads": 3801,
+   "people": {
+    "waiting": 52522,
+    "choosing": 548,
+    "seats_in_cart": 12493,
+    "ordered": 430,
+    "left": 10208,
+    "not_arrived_yet": 23799
+   },
+   "seats_free_on_the_map": 5001
+  },
+  {
+   "seconds_from_opening": 262,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 338,
+    "p95_ms": 413,
+    "p99_ms": 420
+   },
+   "let_in": 140,
+   "seat_requests": {
+    "held": 87,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 314,
+    "p99_ms": 350
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 670,
+    "p95_ms": 758,
+    "p99_ms": 758
+   },
+   "map_and_line_reads": 5857,
+   "people": {
+    "waiting": 52478,
+    "choosing": 566,
+    "seats_in_cart": 12540,
+    "ordered": 438,
+    "left": 10299,
+    "not_arrived_yet": 23679
+   },
+   "seats_free_on_the_map": 4874
+  },
+  {
+   "seconds_from_opening": 267,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 408,
+    "p99_ms": 418
+   },
+   "let_in": 132,
+   "seat_requests": {
+    "held": 88,
+    "already_taken": 3
+   },
+   "seat_request_time": {
+    "half_within_ms": 293,
+    "p95_ms": 313,
+    "p99_ms": 359
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 680,
+    "p95_ms": 738,
+    "p99_ms": 738
+   },
+   "map_and_line_reads": 4050,
+   "people": {
+    "waiting": 52491,
+    "choosing": 528,
+    "seats_in_cart": 12591,
+    "ordered": 448,
+    "left": 10381,
+    "not_arrived_yet": 23561
+   },
+   "seats_free_on_the_map": 4692
+  },
+  {
+   "seconds_from_opening": 272,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 411,
+    "p99_ms": 422
+   },
+   "let_in": 130,
+   "seat_requests": {
+    "held": 94,
+    "already_taken": 6
+   },
+   "seat_request_time": {
+    "half_within_ms": 296,
+    "p95_ms": 314,
+    "p99_ms": 327
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 655,
+    "p95_ms": 687,
+    "p99_ms": 687
+   },
+   "map_and_line_reads": 5411,
+   "people": {
+    "waiting": 52467,
+    "choosing": 518,
+    "seats_in_cart": 12648,
+    "ordered": 460,
+    "left": 10464,
+    "not_arrived_yet": 23443
+   },
+   "seats_free_on_the_map": 4577
+  },
+  {
+   "seconds_from_opening": 277,
+   "joins": 121,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 409,
+    "p99_ms": 423
+   },
+   "let_in": 113,
+   "seat_requests": {
+    "held": 84,
+    "already_taken": 5
+   },
+   "seat_request_time": {
+    "half_within_ms": 291,
+    "p95_ms": 336,
+    "p99_ms": 646
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 670,
+    "p95_ms": 679,
+    "p99_ms": 679
+   },
+   "map_and_line_reads": 3705,
+   "people": {
+    "waiting": 52482,
+    "choosing": 489,
+    "seats_in_cart": 12700,
+    "ordered": 469,
+    "left": 10538,
+    "not_arrived_yet": 23322
+   },
+   "seats_free_on_the_map": 4412
+  },
+  {
+   "seconds_from_opening": 282,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 343,
+    "p95_ms": 415,
+    "p99_ms": 478
+   },
+   "let_in": 107,
+   "seat_requests": {
+    "held": 79,
+    "already_taken": 4
+   },
+   "seat_request_time": {
+    "half_within_ms": 297,
+    "p95_ms": 330,
+    "p99_ms": 522
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 687,
+    "p95_ms": 741,
+    "p99_ms": 741
+   },
+   "map_and_line_reads": 5750,
+   "people": {
+    "waiting": 52487,
+    "choosing": 476,
+    "seats_in_cart": 12734,
+    "ordered": 480,
+    "left": 10619,
+    "not_arrived_yet": 23204
+   },
+   "seats_free_on_the_map": 4320
+  },
+  {
+   "seconds_from_opening": 287,
+   "joins": 119,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 410,
+    "p99_ms": 419
+   },
+   "let_in": 115,
+   "seat_requests": {
+    "held": 78,
+    "already_taken": 3
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 314,
+    "p99_ms": 328
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 668,
+    "p95_ms": 708,
+    "p99_ms": 708
+   },
+   "map_and_line_reads": 3653,
+   "people": {
+    "waiting": 52493,
+    "choosing": 456,
+    "seats_in_cart": 12769,
+    "ordered": 491,
+    "left": 10706,
+    "not_arrived_yet": 23085
+   },
+   "seats_free_on_the_map": 4189
+  },
+  {
+   "seconds_from_opening": 292,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 413,
+    "p99_ms": 417
+   },
+   "let_in": 99,
+   "seat_requests": {
+    "held": 75,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 293,
+    "p95_ms": 321,
+    "p99_ms": 328
+   },
+   "orders": 7,
+   "order_time": {
+    "half_within_ms": 675,
+    "p95_ms": 719,
+    "p99_ms": 719
+   },
+   "map_and_line_reads": 5615,
+   "people": {
+    "waiting": 52472,
+    "choosing": 481,
+    "seats_in_cart": 12815,
+    "ordered": 498,
+    "left": 10767,
+    "not_arrived_yet": 22967
+   },
+   "seats_free_on_the_map": 4068
+  },
+  {
+   "seconds_from_opening": 297,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 333,
+    "p95_ms": 417,
+    "p99_ms": 466
+   },
+   "let_in": 114,
+   "seat_requests": {
+    "held": 73,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 327,
+    "p99_ms": 536
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 691,
+    "p95_ms": 919,
+    "p99_ms": 919
+   },
+   "map_and_line_reads": 3465,
+   "people": {
+    "waiting": 52509,
+    "choosing": 427,
+    "seats_in_cart": 12852,
+    "ordered": 510,
+    "left": 10855,
+    "not_arrived_yet": 22847
+   },
+   "seats_free_on_the_map": 4001
+  },
+  {
+   "seconds_from_opening": 302,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 333,
+    "p95_ms": 412,
+    "p99_ms": 421
+   },
+   "let_in": 114,
+   "seat_requests": {
+    "held": 61,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 313,
+    "p99_ms": 569
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 688,
+    "p95_ms": 724,
+    "p99_ms": 724
+   },
+   "map_and_line_reads": 3811,
+   "people": {
+    "waiting": 52534,
+    "choosing": 421,
+    "seats_in_cart": 12875,
+    "ordered": 518,
+    "left": 10925,
+    "not_arrived_yet": 22727
+   },
+   "seats_free_on_the_map": 3870
+  },
+  {
+   "seconds_from_opening": 307,
+   "joins": 119,
+   "join_time": {
+    "half_within_ms": 339,
+    "p95_ms": 410,
+    "p99_ms": 417
+   },
+   "let_in": 95,
+   "seat_requests": {
+    "held": 80,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 293,
+    "p95_ms": 312,
+    "p99_ms": 319
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 663,
+    "p95_ms": 797,
+    "p99_ms": 797
+   },
+   "map_and_line_reads": 5229,
+   "people": {
+    "waiting": 52558,
+    "choosing": 400,
+    "seats_in_cart": 12921,
+    "ordered": 528,
+    "left": 10985,
+    "not_arrived_yet": 22608
+   },
+   "seats_free_on_the_map": 3735
+  },
+  {
+   "seconds_from_opening": 312,
+   "joins": 119,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 410,
+    "p99_ms": 421
+   },
+   "let_in": 90,
+   "seat_requests": {
+    "held": 72,
+    "already_taken": 6
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 317,
+    "p99_ms": 388
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 670,
+    "p95_ms": 750,
+    "p99_ms": 750
+   },
+   "map_and_line_reads": 3565,
+   "people": {
+    "waiting": 52581,
+    "choosing": 376,
+    "seats_in_cart": 12961,
+    "ordered": 540,
+    "left": 11053,
+    "not_arrived_yet": 22489
+   },
+   "seats_free_on_the_map": 3643
+  },
+  {
+   "seconds_from_opening": 317,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 413,
+    "p99_ms": 424
+   },
+   "let_in": 106,
+   "seat_requests": {
+    "held": 53,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 550,
+    "p99_ms": 1037
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 649,
+    "p95_ms": 719,
+    "p99_ms": 719
+   },
+   "map_and_line_reads": 5522,
+   "people": {
+    "waiting": 52548,
+    "choosing": 430,
+    "seats_in_cart": 12987,
+    "ordered": 549,
+    "left": 11115,
+    "not_arrived_yet": 22371
+   },
+   "seats_free_on_the_map": 3578
+  },
+  {
+   "seconds_from_opening": 322,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 411,
+    "p99_ms": 415
+   },
+   "let_in": 115,
+   "seat_requests": {
+    "held": 45,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 296,
+    "p95_ms": 328,
+    "p99_ms": 396
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 651,
+    "p95_ms": 695,
+    "p99_ms": 695
+   },
+   "map_and_line_reads": 3448,
+   "people": {
+    "waiting": 52587,
+    "choosing": 425,
+    "seats_in_cart": 13001,
+    "ordered": 560,
+    "left": 11176,
+    "not_arrived_yet": 22251
+   },
+   "seats_free_on_the_map": 3433
+  },
+  {
+   "seconds_from_opening": 327,
+   "joins": 117,
+   "join_time": {
+    "half_within_ms": 333,
+    "p95_ms": 412,
+    "p99_ms": 415
+   },
+   "let_in": 93,
+   "seat_requests": {
+    "held": 64,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 293,
+    "p95_ms": 318,
+    "p99_ms": 320
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 667,
+    "p95_ms": 724,
+    "p99_ms": 724
+   },
+   "map_and_line_reads": 3886,
+   "people": {
+    "waiting": 52635,
+    "choosing": 399,
+    "seats_in_cart": 13038,
+    "ordered": 571,
+    "left": 11223,
+    "not_arrived_yet": 22134
+   },
+   "seats_free_on_the_map": 3360
+  },
+  {
+   "seconds_from_opening": 332,
+   "joins": 122,
+   "join_time": {
+    "half_within_ms": 338,
+    "p95_ms": 407,
+    "p99_ms": 418
+   },
+   "let_in": 70,
+   "seat_requests": {
+    "held": 73,
+    "already_taken": 3
+   },
+   "seat_request_time": {
+    "half_within_ms": 293,
+    "p95_ms": 313,
+    "p99_ms": 346
+   },
+   "orders": 6,
+   "order_time": {
+    "half_within_ms": 685,
+    "p95_ms": 817,
+    "p99_ms": 817
+   },
+   "map_and_line_reads": 5019,
+   "people": {
+    "waiting": 52667,
+    "choosing": 374,
+    "seats_in_cart": 13083,
+    "ordered": 577,
+    "left": 11287,
+    "not_arrived_yet": 22012
+   },
+   "seats_free_on_the_map": 3233
+  },
+  {
+   "seconds_from_opening": 337,
+   "joins": 117,
+   "join_time": {
+    "half_within_ms": 339,
+    "p95_ms": 408,
+    "p99_ms": 416
+   },
+   "let_in": 118,
+   "seat_requests": {
+    "held": 55,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 344,
+    "p99_ms": 386
+   },
+   "orders": 13,
+   "order_time": {
+    "half_within_ms": 675,
+    "p95_ms": 735,
+    "p99_ms": 735
+   },
+   "map_and_line_reads": 3560,
+   "people": {
+    "waiting": 52677,
+    "choosing": 389,
+    "seats_in_cart": 13106,
+    "ordered": 590,
+    "left": 11343,
+    "not_arrived_yet": 21895
+   },
+   "seats_free_on_the_map": 3105
+  },
+  {
+   "seconds_from_opening": 342,
+   "joins": 121,
+   "join_time": {
+    "half_within_ms": 338,
+    "p95_ms": 410,
+    "p99_ms": 423
+   },
+   "let_in": 90,
+   "seat_requests": {
+    "held": 63,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 292,
+    "p95_ms": 310,
+    "p99_ms": 318
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 645,
+    "p95_ms": 686,
+    "p99_ms": 686
+   },
+   "map_and_line_reads": 5476,
+   "people": {
+    "waiting": 52663,
+    "choosing": 416,
+    "seats_in_cart": 13153,
+    "ordered": 598,
+    "left": 11396,
+    "not_arrived_yet": 21774
+   },
+   "seats_free_on_the_map": 2956
+  },
+  {
+   "seconds_from_opening": 347,
+   "joins": 119,
+   "join_time": {
+    "half_within_ms": 334,
+    "p95_ms": 411,
+    "p99_ms": 419
+   },
+   "let_in": 114,
+   "seat_requests": {
+    "held": 63,
+    "already_taken": 8
+   },
+   "seat_request_time": {
+    "half_within_ms": 293,
+    "p95_ms": 319,
+    "p99_ms": 595
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 672,
+    "p95_ms": 730,
+    "p99_ms": 730
+   },
+   "map_and_line_reads": 3537,
+   "people": {
+    "waiting": 52710,
+    "choosing": 381,
+    "seats_in_cart": 13195,
+    "ordered": 608,
+    "left": 11451,
+    "not_arrived_yet": 21655
+   },
+   "seats_free_on_the_map": 2826
+  },
+  {
+   "seconds_from_opening": 352,
+   "joins": 116,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 417,
+    "p99_ms": 424
+   },
+   "let_in": 81,
+   "seat_requests": {
+    "held": 68,
+    "already_taken": 4
+   },
+   "seat_request_time": {
+    "half_within_ms": 296,
+    "p95_ms": 324,
+    "p99_ms": 346
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 674,
+    "p95_ms": 792,
+    "p99_ms": 792
+   },
+   "map_and_line_reads": 5439,
+   "people": {
+    "waiting": 52742,
+    "choosing": 368,
+    "seats_in_cart": 13244,
+    "ordered": 620,
+    "left": 11487,
+    "not_arrived_yet": 21539
+   },
+   "seats_free_on_the_map": 2714
+  },
+  {
+   "seconds_from_opening": 357,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 411,
+    "p99_ms": 420
+   },
+   "let_in": 59,
+   "seat_requests": {
+    "held": 50,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 335,
+    "p99_ms": 659
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 786,
+    "p95_ms": 1018,
+    "p99_ms": 1018
+   },
+   "map_and_line_reads": 3238,
+   "people": {
+    "waiting": 52804,
+    "choosing": 346,
+    "seats_in_cart": 13276,
+    "ordered": 628,
+    "left": 11527,
+    "not_arrived_yet": 21419
+   },
+   "seats_free_on_the_map": 2588
+  },
+  {
+   "seconds_from_opening": 362,
+   "joins": 119,
+   "join_time": {
+    "half_within_ms": 343,
+    "p95_ms": 414,
+    "p99_ms": 427
+   },
+   "let_in": 86,
+   "seat_requests": {
+    "held": 70,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 317,
+    "p99_ms": 321
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 668,
+    "p95_ms": 802,
+    "p99_ms": 802
+   },
+   "map_and_line_reads": 3419,
+   "people": {
+    "waiting": 52863,
+    "choosing": 298,
+    "seats_in_cart": 13320,
+    "ordered": 640,
+    "left": 11579,
+    "not_arrived_yet": 21300
+   },
+   "seats_free_on_the_map": 2482
+  },
+  {
+   "seconds_from_opening": 367,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 407,
+    "p99_ms": 432
+   },
+   "let_in": 86,
+   "seat_requests": {
+    "held": 44,
+    "already_taken": 3
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 317,
+    "p99_ms": 541
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 661,
+    "p95_ms": 743,
+    "p99_ms": 743
+   },
+   "map_and_line_reads": 5528,
+   "people": {
+    "waiting": 52850,
+    "choosing": 357,
+    "seats_in_cart": 13347,
+    "ordered": 651,
+    "left": 11615,
+    "not_arrived_yet": 21180
+   },
+   "seats_free_on_the_map": 2393
+  },
+  {
+   "seconds_from_opening": 372,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 413,
+    "p99_ms": 419
+   },
+   "let_in": 94,
+   "seat_requests": {
+    "held": 47,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 297,
+    "p95_ms": 325,
+    "p99_ms": 396
+   },
+   "orders": 6,
+   "order_time": {
+    "half_within_ms": 677,
+    "p95_ms": 717,
+    "p99_ms": 717
+   },
+   "map_and_line_reads": 3437,
+   "people": {
+    "waiting": 52914,
+    "choosing": 332,
+    "seats_in_cart": 13382,
+    "ordered": 657,
+    "left": 11653,
+    "not_arrived_yet": 21062
+   },
+   "seats_free_on_the_map": 2277
+  },
+  {
+   "seconds_from_opening": 377,
+   "joins": 122,
+   "join_time": {
+    "half_within_ms": 339,
+    "p95_ms": 417,
+    "p99_ms": 421
+   },
+   "let_in": 72,
+   "seat_requests": {
+    "held": 50,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 292,
+    "p95_ms": 315,
+    "p99_ms": 317
+   },
+   "orders": 13,
+   "order_time": {
+    "half_within_ms": 647,
+    "p95_ms": 714,
+    "p99_ms": 714
+   },
+   "map_and_line_reads": 5520,
+   "people": {
+    "waiting": 52924,
+    "choosing": 356,
+    "seats_in_cart": 13413,
+    "ordered": 670,
+    "left": 11697,
+    "not_arrived_yet": 20940
+   },
+   "seats_free_on_the_map": 2158
+  },
+  {
+   "seconds_from_opening": 382,
+   "joins": 117,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 419,
+    "p99_ms": 424
+   },
+   "let_in": 100,
+   "seat_requests": {
+    "held": 47,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 296,
+    "p95_ms": 310,
+    "p99_ms": 324
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 679,
+    "p95_ms": 736,
+    "p99_ms": 736
+   },
+   "map_and_line_reads": 4454,
+   "people": {
+    "waiting": 52958,
+    "choosing": 360,
+    "seats_in_cart": 13447,
+    "ordered": 678,
+    "left": 11734,
+    "not_arrived_yet": 20823
+   },
+   "seats_free_on_the_map": 2060
+  },
+  {
+   "seconds_from_opening": 387,
+   "joins": 122,
+   "join_time": {
+    "half_within_ms": 339,
+    "p95_ms": 413,
+    "p99_ms": 520
+   },
+   "let_in": 92,
+   "seat_requests": {
+    "held": 51,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 293,
+    "p95_ms": 309,
+    "p99_ms": 320
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 650,
+    "p95_ms": 765,
+    "p99_ms": 765
+   },
+   "map_and_line_reads": 3449,
+   "people": {
+    "waiting": 52998,
+    "choosing": 354,
+    "seats_in_cart": 13478,
+    "ordered": 688,
+    "left": 11781,
+    "not_arrived_yet": 20701
+   },
+   "seats_free_on_the_map": 1954
+  },
+  {
+   "seconds_from_opening": 392,
+   "joins": 117,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 413,
+    "p99_ms": 427
+   },
+   "let_in": 83,
+   "seat_requests": {
+    "held": 54,
+    "already_taken": 5
+   },
+   "seat_request_time": {
+    "half_within_ms": 296,
+    "p95_ms": 343,
+    "p99_ms": 1226
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 653,
+    "p95_ms": 679,
+    "p99_ms": 679
+   },
+   "map_and_line_reads": 4211,
+   "people": {
+    "waiting": 53039,
+    "choosing": 342,
+    "seats_in_cart": 13517,
+    "ordered": 700,
+    "left": 11818,
+    "not_arrived_yet": 20584
+   },
+   "seats_free_on_the_map": 1847
+  },
+  {
+   "seconds_from_opening": 397,
+   "joins": 117,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 413,
+    "p99_ms": 419
+   },
+   "let_in": 72,
+   "seat_requests": {
+    "held": 51,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 363,
+    "p99_ms": 575
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 669,
+    "p95_ms": 694,
+    "p99_ms": 694
+   },
+   "map_and_line_reads": 4533,
+   "people": {
+    "waiting": 53066,
+    "choosing": 345,
+    "seats_in_cart": 13552,
+    "ordered": 708,
+    "left": 11862,
+    "not_arrived_yet": 20467
+   },
+   "seats_free_on_the_map": 1701
+  },
+  {
+   "seconds_from_opening": 402,
+   "joins": 120,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 412,
+    "p99_ms": 420
+   },
+   "let_in": 74,
+   "seat_requests": {
+    "held": 64,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 322,
+    "p99_ms": 391
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 666,
+    "p95_ms": 715,
+    "p99_ms": 715
+   },
+   "map_and_line_reads": 4351,
+   "people": {
+    "waiting": 53121,
+    "choosing": 310,
+    "seats_in_cart": 13594,
+    "ordered": 720,
+    "left": 11908,
+    "not_arrived_yet": 20347
+   },
+   "seats_free_on_the_map": 1586
+  },
+  {
+   "seconds_from_opening": 407,
+   "joins": 118,
+   "join_time": {
+    "half_within_ms": 338,
+    "p95_ms": 408,
+    "p99_ms": 428
+   },
+   "let_in": 60,
+   "seat_requests": {
+    "held": 47,
+    "already_taken": 5
+   },
+   "seat_request_time": {
+    "half_within_ms": 297,
+    "p95_ms": 313,
+    "p99_ms": 373
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 663,
+    "p95_ms": 712,
+    "p99_ms": 712
+   },
+   "map_and_line_reads": 4382,
+   "people": {
+    "waiting": 53186,
+    "choosing": 285,
+    "seats_in_cart": 13627,
+    "ordered": 730,
+    "left": 11943,
+    "not_arrived_yet": 20229
+   },
+   "seats_free_on_the_map": 1477
+  },
+  {
+   "seconds_from_opening": 412,
+   "joins": 121,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 410,
+    "p99_ms": 422
+   },
+   "let_in": 54,
+   "seat_requests": {
+    "held": 47,
+    "already_taken": 3
+   },
+   "seat_request_time": {
+    "half_within_ms": 297,
+    "p95_ms": 316,
+    "p99_ms": 323
+   },
+   "orders": 7,
+   "order_time": {
+    "half_within_ms": 670,
+    "p95_ms": 700,
+    "p99_ms": 700
+   },
+   "map_and_line_reads": 3374,
+   "people": {
+    "waiting": 53265,
+    "choosing": 239,
+    "seats_in_cart": 13661,
+    "ordered": 737,
+    "left": 11990,
+    "not_arrived_yet": 20108
+   },
+   "seats_free_on_the_map": 1404
+  },
+  {
+   "seconds_from_opening": 417,
+   "joins": 183,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 409,
+    "p99_ms": 648
+   },
+   "let_in": 48,
+   "seat_requests": {
+    "held": 46,
+    "already_taken": 6
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 311,
+    "p99_ms": 495
+   },
+   "orders": 13,
+   "order_time": {
+    "half_within_ms": 647,
+    "p95_ms": 717,
+    "p99_ms": 717
+   },
+   "map_and_line_reads": 3982,
+   "people": {
+    "waiting": 53404,
+    "choosing": 215,
+    "seats_in_cart": 13691,
+    "ordered": 750,
+    "left": 12015,
+    "not_arrived_yet": 19925
+   },
+   "seats_free_on_the_map": 1291
+  },
+  {
+   "seconds_from_opening": 422,
+   "joins": 830,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 411,
+    "p99_ms": 421
+   },
+   "let_in": 35,
+   "seat_requests": {
+    "held": 39,
+    "already_taken": 5
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 313,
+    "p99_ms": 337
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 654,
+    "p95_ms": 726,
+    "p99_ms": 726
+   },
+   "map_and_line_reads": 4465,
+   "people": {
+    "waiting": 54191,
+    "choosing": 195,
+    "seats_in_cart": 13717,
+    "ordered": 758,
+    "left": 12044,
+    "not_arrived_yet": 19095
+   },
+   "seats_free_on_the_map": 1248
+  },
+  {
+   "seconds_from_opening": 427,
+   "joins": 834,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 412,
+    "p99_ms": 425
+   },
+   "let_in": 36,
+   "seat_requests": {
+    "held": 30,
+    "already_taken": 3
+   },
+   "seat_request_time": {
+    "half_within_ms": 296,
+    "p95_ms": 314,
+    "p99_ms": 1150
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 662,
+    "p95_ms": 716,
+    "p99_ms": 716
+   },
+   "map_and_line_reads": 4364,
+   "people": {
+    "waiting": 54993,
+    "choosing": 170,
+    "seats_in_cart": 13733,
+    "ordered": 768,
+    "left": 12075,
+    "not_arrived_yet": 18261
+   },
+   "seats_free_on_the_map": 1181
+  },
+  {
+   "seconds_from_opening": 432,
+   "joins": 834,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 413,
+    "p99_ms": 425
+   },
+   "let_in": 23,
+   "seat_requests": {
+    "held": 29,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 299,
+    "p95_ms": 320,
+    "p99_ms": 321
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 669,
+    "p95_ms": 724,
+    "p99_ms": 724
+   },
+   "map_and_line_reads": 4252,
+   "people": {
+    "waiting": 55800,
+    "choosing": 151,
+    "seats_in_cart": 13747,
+    "ordered": 780,
+    "left": 12095,
+    "not_arrived_yet": 17427
+   },
+   "seats_free_on_the_map": 1138
+  },
+  {
+   "seconds_from_opening": 437,
+   "joins": 837,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 412,
+    "p99_ms": 425
+   },
+   "let_in": 50,
+   "seat_requests": {
+    "held": 29,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 299,
+    "p95_ms": 318,
+    "p99_ms": 510
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 694,
+    "p95_ms": 757,
+    "p99_ms": 757
+   },
+   "map_and_line_reads": 4308,
+   "people": {
+    "waiting": 56589,
+    "choosing": 154,
+    "seats_in_cart": 13762,
+    "ordered": 788,
+    "left": 12117,
+    "not_arrived_yet": 16590
+   },
+   "seats_free_on_the_map": 1105
+  },
+  {
+   "seconds_from_opening": 442,
+   "joins": 832,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 412,
+    "p99_ms": 421
+   },
+   "let_in": 34,
+   "seat_requests": {
+    "held": 26,
+    "already_taken": 3
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 924,
+    "p99_ms": 1278
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 664,
+    "p95_ms": 1359,
+    "p99_ms": 1359
+   },
+   "map_and_line_reads": 4551,
+   "people": {
+    "waiting": 57390,
+    "choosing": 140,
+    "seats_in_cart": 13764,
+    "ordered": 800,
+    "left": 12148,
+    "not_arrived_yet": 15758
+   },
+   "seats_free_on_the_map": 1047
+  },
+  {
+   "seconds_from_opening": 447,
+   "joins": 834,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 412,
+    "p99_ms": 426
+   },
+   "let_in": 37,
+   "seat_requests": {
+    "held": 20,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 298,
+    "p95_ms": 320,
+    "p99_ms": 569
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 655,
+    "p95_ms": 733,
+    "p99_ms": 733
+   },
+   "map_and_line_reads": 4592,
+   "people": {
+    "waiting": 58188,
+    "choosing": 143,
+    "seats_in_cart": 13770,
+    "ordered": 809,
+    "left": 12166,
+    "not_arrived_yet": 14924
+   },
+   "seats_free_on_the_map": 998
+  },
+  {
+   "seconds_from_opening": 452,
+   "joins": 829,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 410,
+    "p99_ms": 425
+   },
+   "let_in": 25,
+   "seat_requests": {
+    "held": 31,
+    "already_taken": 3
+   },
+   "seat_request_time": {
+    "half_within_ms": 296,
+    "p95_ms": 328,
+    "p99_ms": 548
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 693,
+    "p95_ms": 795,
+    "p99_ms": 795
+   },
+   "map_and_line_reads": 4556,
+   "people": {
+    "waiting": 58994,
+    "choosing": 119,
+    "seats_in_cart": 13786,
+    "ordered": 817,
+    "left": 12189,
+    "not_arrived_yet": 14095
+   },
+   "seats_free_on_the_map": 960
+  },
+  {
+   "seconds_from_opening": 457,
+   "joins": 839,
+   "join_time": {
+    "half_within_ms": 338,
+    "p95_ms": 411,
+    "p99_ms": 425
+   },
+   "let_in": 26,
+   "seat_requests": {
+    "held": 18,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 298,
+    "p95_ms": 557,
+    "p99_ms": 557
+   },
+   "orders": 13,
+   "order_time": {
+    "half_within_ms": 658,
+    "p95_ms": 735,
+    "p99_ms": 735
+   },
+   "map_and_line_reads": 4453,
+   "people": {
+    "waiting": 59806,
+    "choosing": 111,
+    "seats_in_cart": 13786,
+    "ordered": 830,
+    "left": 12211,
+    "not_arrived_yet": 13256
+   },
+   "seats_free_on_the_map": 926
+  },
+  {
+   "seconds_from_opening": 462,
+   "joins": 829,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 411,
+    "p99_ms": 437
+   },
+   "let_in": 29,
+   "seat_requests": {
+    "held": 13,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 335,
+    "p99_ms": 335
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 655,
+    "p95_ms": 703,
+    "p99_ms": 703
+   },
+   "map_and_line_reads": 4766,
+   "people": {
+    "waiting": 60602,
+    "choosing": 117,
+    "seats_in_cart": 13788,
+    "ordered": 838,
+    "left": 12228,
+    "not_arrived_yet": 12427
+   },
+   "seats_free_on_the_map": 918
+  },
+  {
+   "seconds_from_opening": 467,
+   "joins": 840,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 412,
+    "p99_ms": 422
+   },
+   "let_in": 37,
+   "seat_requests": {
+    "held": 15,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 290,
+    "p95_ms": 310,
+    "p99_ms": 310
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 661,
+    "p95_ms": 744,
+    "p99_ms": 744
+   },
+   "map_and_line_reads": 4653,
+   "people": {
+    "waiting": 61406,
+    "choosing": 125,
+    "seats_in_cart": 13784,
+    "ordered": 848,
+    "left": 12250,
+    "not_arrived_yet": 11587
+   },
+   "seats_free_on_the_map": 875
+  },
+  {
+   "seconds_from_opening": 472,
+   "joins": 831,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 412,
+    "p99_ms": 424
+   },
+   "let_in": 30,
+   "seat_requests": {
+    "held": 22,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 317,
+    "p99_ms": 317
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 665,
+    "p95_ms": 694,
+    "p99_ms": 694
+   },
+   "map_and_line_reads": 5271,
+   "people": {
+    "waiting": 62208,
+    "choosing": 120,
+    "seats_in_cart": 13789,
+    "ordered": 860,
+    "left": 12267,
+    "not_arrived_yet": 10756
+   },
+   "seats_free_on_the_map": 841
+  },
+  {
+   "seconds_from_opening": 477,
+   "joins": 828,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 409,
+    "p99_ms": 421
+   },
+   "let_in": 31,
+   "seat_requests": {
+    "held": 21,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 290,
+    "p95_ms": 306,
+    "p99_ms": 390
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 650,
+    "p95_ms": 743,
+    "p99_ms": 743
+   },
+   "map_and_line_reads": 6090,
+   "people": {
+    "waiting": 63007,
+    "choosing": 115,
+    "seats_in_cart": 13799,
+    "ordered": 868,
+    "left": 12283,
+    "not_arrived_yet": 9928
+   },
+   "seats_free_on_the_map": 798
+  },
+  {
+   "seconds_from_opening": 482,
+   "joins": 838,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 412,
+    "p99_ms": 428
+   },
+   "let_in": 15,
+   "seat_requests": {
+    "held": 18,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 300,
+    "p95_ms": 344,
+    "p99_ms": 344
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 663,
+    "p95_ms": 821,
+    "p99_ms": 821
+   },
+   "map_and_line_reads": 4873,
+   "people": {
+    "waiting": 63834,
+    "choosing": 95,
+    "seats_in_cart": 13799,
+    "ordered": 879,
+    "left": 12303,
+    "not_arrived_yet": 9090
+   },
+   "seats_free_on_the_map": 781
+  },
+  {
+   "seconds_from_opening": 487,
+   "joins": 832,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 413,
+    "p99_ms": 430
+   },
+   "let_in": 17,
+   "seat_requests": {
+    "held": 18,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 299,
+    "p95_ms": 313,
+    "p99_ms": 313
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 671,
+    "p95_ms": 725,
+    "p99_ms": 725
+   },
+   "map_and_line_reads": 5083,
+   "people": {
+    "waiting": 64644,
+    "choosing": 86,
+    "seats_in_cart": 13804,
+    "ordered": 889,
+    "left": 12319,
+    "not_arrived_yet": 8258
+   },
+   "seats_free_on_the_map": 717
+  },
+  {
+   "seconds_from_opening": 492,
+   "joins": 833,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 411,
+    "p99_ms": 424
+   },
+   "let_in": 13,
+   "seat_requests": {
+    "held": 19,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 644,
+    "p99_ms": 644
+   },
+   "orders": 7,
+   "order_time": {
+    "half_within_ms": 687,
+    "p95_ms": 758,
+    "p99_ms": 758
+   },
+   "map_and_line_reads": 4908,
+   "people": {
+    "waiting": 65465,
+    "choosing": 66,
+    "seats_in_cart": 13812,
+    "ordered": 896,
+    "left": 12336,
+    "not_arrived_yet": 7425
+   },
+   "seats_free_on_the_map": 698
+  },
+  {
+   "seconds_from_opening": 497,
+   "joins": 833,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 412,
+    "p99_ms": 430
+   },
+   "let_in": 25,
+   "seat_requests": {
+    "held": 10,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 298,
+    "p95_ms": 317,
+    "p99_ms": 317
+   },
+   "orders": 14,
+   "order_time": {
+    "half_within_ms": 662,
+    "p95_ms": 712,
+    "p99_ms": 712
+   },
+   "map_and_line_reads": 5168,
+   "people": {
+    "waiting": 66276,
+    "choosing": 67,
+    "seats_in_cart": 13807,
+    "ordered": 910,
+    "left": 12348,
+    "not_arrived_yet": 6592
+   },
+   "seats_free_on_the_map": 679
+  },
+  {
+   "seconds_from_opening": 502,
+   "joins": 836,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 413,
+    "p99_ms": 424
+   },
+   "let_in": 23,
+   "seat_requests": {
+    "held": 13,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 302,
+    "p95_ms": 314,
+    "p99_ms": 314
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 676,
+    "p95_ms": 754,
+    "p99_ms": 754
+   },
+   "map_and_line_reads": 5183,
+   "people": {
+    "waiting": 67090,
+    "choosing": 70,
+    "seats_in_cart": 13811,
+    "ordered": 918,
+    "left": 12355,
+    "not_arrived_yet": 5756
+   },
+   "seats_free_on_the_map": 657
+  },
+  {
+   "seconds_from_opening": 507,
+   "joins": 834,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 411,
+    "p99_ms": 426
+   },
+   "let_in": 15,
+   "seat_requests": {
+    "held": 13,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 302,
+    "p95_ms": 336,
+    "p99_ms": 336
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 675,
+    "p95_ms": 702,
+    "p99_ms": 702
+   },
+   "map_and_line_reads": 5143,
+   "people": {
+    "waiting": 67902,
+    "choosing": 72,
+    "seats_in_cart": 13811,
+    "ordered": 928,
+    "left": 12365,
+    "not_arrived_yet": 4922
+   },
+   "seats_free_on_the_map": 633
+  },
+  {
+   "seconds_from_opening": 512,
+   "joins": 829,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 410,
+    "p99_ms": 422
+   },
+   "let_in": 23,
+   "seat_requests": {
+    "held": 12,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 310,
+    "p95_ms": 332,
+    "p99_ms": 332
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 660,
+    "p95_ms": 780,
+    "p99_ms": 780
+   },
+   "map_and_line_reads": 5548,
+   "people": {
+    "waiting": 68714,
+    "choosing": 73,
+    "seats_in_cart": 13808,
+    "ordered": 940,
+    "left": 12372,
+    "not_arrived_yet": 4093
+   },
+   "seats_free_on_the_map": 627
+  },
+  {
+   "seconds_from_opening": 517,
+   "joins": 833,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 409,
+    "p99_ms": 424
+   },
+   "let_in": 15,
+   "seat_requests": {
+    "held": 9,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 302,
+    "p95_ms": 314,
+    "p99_ms": 314
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 697,
+    "p95_ms": 720,
+    "p99_ms": 720
+   },
+   "map_and_line_reads": 5276,
+   "people": {
+    "waiting": 69532,
+    "choosing": 73,
+    "seats_in_cart": 13806,
+    "ordered": 948,
+    "left": 12381,
+    "not_arrived_yet": 3260
+   },
+   "seats_free_on_the_map": 610
+  },
+  {
+   "seconds_from_opening": 522,
+   "joins": 838,
+   "join_time": {
+    "half_within_ms": 337,
+    "p95_ms": 412,
+    "p99_ms": 426
+   },
+   "let_in": 12,
+   "seat_requests": {
+    "held": 5,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 290,
+    "p95_ms": 307,
+    "p99_ms": 307
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 656,
+    "p95_ms": 705,
+    "p99_ms": 705
+   },
+   "map_and_line_reads": 5262,
+   "people": {
+    "waiting": 70355,
+    "choosing": 77,
+    "seats_in_cart": 13797,
+    "ordered": 959,
+    "left": 12390,
+    "not_arrived_yet": 2422
+   },
+   "seats_free_on_the_map": 571
+  },
+  {
+   "seconds_from_opening": 527,
+   "joins": 832,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 412,
+    "p99_ms": 420
+   },
+   "let_in": 13,
+   "seat_requests": {
+    "held": 16,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 298,
+    "p95_ms": 321,
+    "p99_ms": 321
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 683,
+    "p95_ms": 757,
+    "p99_ms": 757
+   },
+   "map_and_line_reads": 5980,
+   "people": {
+    "waiting": 71178,
+    "choosing": 62,
+    "seats_in_cart": 13804,
+    "ordered": 967,
+    "left": 12399,
+    "not_arrived_yet": 1590
+   },
+   "seats_free_on_the_map": 553
+  },
+  {
+   "seconds_from_opening": 532,
+   "joins": 830,
+   "join_time": {
+    "half_within_ms": 335,
+    "p95_ms": 412,
+    "p99_ms": 422
+   },
+   "let_in": 11,
+   "seat_requests": {
+    "held": 17,
+    "already_taken": 3
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 317,
+    "p99_ms": 317
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 647,
+    "p95_ms": 801,
+    "p99_ms": 801
+   },
+   "map_and_line_reads": 5611,
+   "people": {
+    "waiting": 71992,
+    "choosing": 54,
+    "seats_in_cart": 13809,
+    "ordered": 976,
+    "left": 12409,
+    "not_arrived_yet": 760
+   },
+   "seats_free_on_the_map": 519
+  },
+  {
+   "seconds_from_opening": 537,
+   "joins": 760,
+   "join_time": {
+    "half_within_ms": 336,
+    "p95_ms": 412,
+    "p99_ms": 454
+   },
+   "let_in": 18,
+   "seat_requests": {
+    "held": 10,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 290,
+    "p95_ms": 321,
+    "p99_ms": 321
+   },
+   "orders": 13,
+   "order_time": {
+    "half_within_ms": 663,
+    "p95_ms": 1400,
+    "p99_ms": 1400
+   },
+   "map_and_line_reads": 6012,
+   "people": {
+    "waiting": 72735,
+    "choosing": 54,
+    "seats_in_cart": 13805,
+    "ordered": 989,
+    "left": 12417
+   },
+   "seats_free_on_the_map": 494
+  },
+  {
+   "seconds_from_opening": 542,
+   "joins": 0,
+   "let_in": 12,
+   "seat_requests": {
+    "held": 9,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 300,
+    "p95_ms": 515,
+    "p99_ms": 515
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 659,
+    "p95_ms": 705,
+    "p99_ms": 705
+   },
+   "map_and_line_reads": 4152,
+   "people": {
+    "waiting": 72728,
+    "choosing": 46,
+    "seats_in_cart": 13805,
+    "ordered": 998,
+    "left": 12423
+   },
+   "seats_free_on_the_map": 484
+  },
+  {
+   "seconds_from_opening": 547,
+   "joins": 0,
+   "let_in": 15,
+   "seat_requests": {
+    "held": 6,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 294,
+    "p95_ms": 307,
+    "p99_ms": 307
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 686,
+    "p95_ms": 724,
+    "p99_ms": 724
+   },
+   "map_and_line_reads": 5464,
+   "people": {
+    "waiting": 72711,
+    "choosing": 53,
+    "seats_in_cart": 13800,
+    "ordered": 1008,
+    "left": 12428
+   },
+   "seats_free_on_the_map": 471
+  },
+  {
+   "seconds_from_opening": 552,
+   "joins": 0,
+   "let_in": 21,
+   "seat_requests": {
+    "held": 9,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 297,
+    "p95_ms": 322,
+    "p99_ms": 322
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 678,
+    "p95_ms": 731,
+    "p99_ms": 731
+   },
+   "map_and_line_reads": 5161,
+   "people": {
+    "waiting": 72692,
+    "choosing": 54,
+    "seats_in_cart": 13796,
+    "ordered": 1020,
+    "left": 12438
+   },
+   "seats_free_on_the_map": 460
+  },
+  {
+   "seconds_from_opening": 557,
+   "joins": 0,
+   "let_in": 8,
+   "seat_requests": {
+    "held": 7,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 305,
+    "p95_ms": 334,
+    "p99_ms": 334
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 659,
+    "p95_ms": 695,
+    "p99_ms": 695
+   },
+   "map_and_line_reads": 7114,
+   "people": {
+    "waiting": 72676,
+    "choosing": 59,
+    "seats_in_cart": 13790,
+    "ordered": 1028,
+    "left": 12447
+   },
+   "seats_free_on_the_map": 440
+  },
+  {
+   "seconds_from_opening": 562,
+   "joins": 0,
+   "let_in": 16,
+   "seat_requests": {
+    "held": 11,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 296,
+    "p95_ms": 1255,
+    "p99_ms": 1255
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 673,
+    "p95_ms": 741,
+    "p99_ms": 741
+   },
+   "map_and_line_reads": 3774,
+   "people": {
+    "waiting": 72663,
+    "choosing": 55,
+    "seats_in_cart": 13789,
+    "ordered": 1039,
+    "left": 12454
+   },
+   "seats_free_on_the_map": 440
+  },
+  {
+   "seconds_from_opening": 567,
+   "joins": 0,
+   "let_in": 15,
+   "seat_requests": {
+    "held": 9,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 305,
+    "p95_ms": 323,
+    "p99_ms": 323
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 674,
+    "p95_ms": 848,
+    "p99_ms": 848
+   },
+   "map_and_line_reads": 4378,
+   "people": {
+    "waiting": 72653,
+    "choosing": 52,
+    "seats_in_cart": 13788,
+    "ordered": 1047,
+    "left": 12460
+   },
+   "seats_free_on_the_map": 415
+  },
+  {
+   "seconds_from_opening": 572,
+   "joins": 0,
+   "let_in": 23,
+   "seat_requests": {
+    "held": 8,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 300,
+    "p95_ms": 510,
+    "p99_ms": 510
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 648,
+    "p95_ms": 684,
+    "p99_ms": 684
+   },
+   "map_and_line_reads": 6616,
+   "people": {
+    "waiting": 72625,
+    "choosing": 67,
+    "seats_in_cart": 13786,
+    "ordered": 1056,
+    "left": 12466
+   },
+   "seats_free_on_the_map": 393
+  },
+  {
+   "seconds_from_opening": 577,
+   "joins": 0,
+   "let_in": 9,
+   "seat_requests": {
+    "held": 6,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 295,
+    "p95_ms": 309,
+    "p99_ms": 309
+   },
+   "orders": 13,
+   "order_time": {
+    "half_within_ms": 656,
+    "p95_ms": 715,
+    "p99_ms": 715
+   },
+   "map_and_line_reads": 3932,
+   "people": {
+    "waiting": 72617,
+    "choosing": 61,
+    "seats_in_cart": 13776,
+    "ordered": 1069,
+    "left": 12477
+   },
+   "seats_free_on_the_map": 373
+  },
+  {
+   "seconds_from_opening": 582,
+   "joins": 0,
+   "let_in": 20,
+   "seat_requests": {
+    "held": 16,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 300,
+    "p95_ms": 322,
+    "p99_ms": 322
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 669,
+    "p95_ms": 758,
+    "p99_ms": 758
+   },
+   "map_and_line_reads": 7066,
+   "people": {
+    "waiting": 72590,
+    "choosing": 68,
+    "seats_in_cart": 13780,
+    "ordered": 1078,
+    "left": 12484
+   },
+   "seats_free_on_the_map": 347
+  },
+  {
+   "seconds_from_opening": 587,
+   "joins": 0,
+   "let_in": 18,
+   "seat_requests": {
+    "held": 11,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 308,
+    "p95_ms": 634,
+    "p99_ms": 634
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 650,
+    "p95_ms": 711,
+    "p99_ms": 711
+   },
+   "map_and_line_reads": 3708,
+   "people": {
+    "waiting": 72574,
+    "choosing": 70,
+    "seats_in_cart": 13778,
+    "ordered": 1088,
+    "left": 12490
+   },
+   "seats_free_on_the_map": 338
+  },
+  {
+   "seconds_from_opening": 592,
+   "joins": 0,
+   "let_in": 16,
+   "seat_requests": {
+    "held": 8,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 301,
+    "p95_ms": 316,
+    "p99_ms": 316
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 656,
+    "p95_ms": 689,
+    "p99_ms": 689
+   },
+   "map_and_line_reads": 4018,
+   "people": {
+    "waiting": 72568,
+    "choosing": null,
+    "seats_in_cart": 13774,
+    "ordered": 1100,
+    "left": 12503
+   },
+   "seats_free_on_the_map": 317
+  },
+  {
+   "seconds_from_opening": 597,
+   "joins": 0,
+   "let_in": 12,
+   "seat_requests": {
+    "held": 8,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 304,
+    "p95_ms": 318,
+    "p99_ms": 318
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 664,
+    "p95_ms": 707,
+    "p99_ms": 707
+   },
+   "map_and_line_reads": 6967,
+   "people": {
+    "waiting": 72551,
+    "choosing": 55,
+    "seats_in_cart": 13774,
+    "ordered": 1108,
+    "left": 12512
+   },
+   "seats_free_on_the_map": 307
+  },
+  {
+   "seconds_from_opening": 602,
+   "joins": 0,
+   "let_in": 14,
+   "seat_requests": {
+    "held": 5,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 304,
+    "p95_ms": 318,
+    "p99_ms": 318
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 653,
+    "p95_ms": 760,
+    "p99_ms": 760
+   },
+   "map_and_line_reads": 3915,
+   "people": {
+    "waiting": 72540,
+    "choosing": 58,
+    "seats_in_cart": 13766,
+    "ordered": 1119,
+    "left": 12517
+   },
+   "seats_free_on_the_map": 283
+  },
+  {
+   "seconds_from_opening": 607,
+   "joins": 0,
+   "let_in": 4,
+   "seat_requests": {
+    "held": 9,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 297,
+    "p95_ms": 311,
+    "p99_ms": 311
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 661,
+    "p95_ms": 820,
+    "p99_ms": 820
+   },
+   "map_and_line_reads": 7046,
+   "people": {
+    "waiting": 72536,
+    "choosing": 49,
+    "seats_in_cart": 13767,
+    "ordered": 1127,
+    "left": 12521
+   },
+   "seats_free_on_the_map": 258
+  },
+  {
+   "seconds_from_opening": 612,
+   "joins": 0,
+   "let_in": 9,
+   "seat_requests": {
+    "held": 12,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 300,
+    "p95_ms": 574,
+    "p99_ms": 574
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 661,
+    "p95_ms": 723,
+    "p99_ms": 723
+   },
+   "map_and_line_reads": 3669,
+   "people": {
+    "waiting": 72525,
+    "choosing": 42,
+    "seats_in_cart": 13768,
+    "ordered": 1136,
+    "left": 12529
+   },
+   "seats_free_on_the_map": 234
+  },
+  {
+   "seconds_from_opening": 617,
+   "joins": 0,
+   "let_in": 10,
+   "seat_requests": {
+    "held": 7,
+    "already_taken": 2
+   },
+   "seat_request_time": {
+    "half_within_ms": 292,
+    "p95_ms": 307,
+    "p99_ms": 307
+   },
+   "orders": 13,
+   "order_time": {
+    "half_within_ms": 649,
+    "p95_ms": 690,
+    "p99_ms": 690
+   },
+   "map_and_line_reads": 3973,
+   "people": {
+    "waiting": 72519,
+    "choosing": null,
+    "seats_in_cart": 13762,
+    "ordered": 1149,
+    "left": 12532
+   },
+   "seats_free_on_the_map": 215
+  },
+  {
+   "seconds_from_opening": 622,
+   "joins": 0,
+   "let_in": 1,
+   "seat_requests": {
+    "held": 8,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 305,
+    "p95_ms": 418,
+    "p99_ms": 418
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 650,
+    "p95_ms": 719,
+    "p99_ms": 719
+   },
+   "map_and_line_reads": 6920,
+   "people": {
+    "waiting": 72518,
+    "choosing": null,
+    "seats_in_cart": 13761,
+    "ordered": 1158,
+    "left": 12538
+   },
+   "seats_free_on_the_map": 208
+  },
+  {
+   "seconds_from_opening": 627,
+   "joins": 0,
+   "let_in": 6,
+   "seat_requests": {
+    "held": 5,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 304,
+    "p95_ms": 428,
+    "p99_ms": 428
+   },
+   "orders": 10,
+   "order_time": {
+    "half_within_ms": 664,
+    "p95_ms": 677,
+    "p99_ms": 677
+   },
+   "map_and_line_reads": 3863,
+   "people": {
+    "waiting": 72510,
+    "choosing": 25,
+    "seats_in_cart": 13754,
+    "ordered": 1168,
+    "left": 12543
+   },
+   "seats_free_on_the_map": 204
+  },
+  {
+   "seconds_from_opening": 632,
+   "joins": 0,
+   "let_in": 10,
+   "seat_requests": {
+    "held": 4,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 319,
+    "p95_ms": 419,
+    "p99_ms": 419
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 656,
+    "p95_ms": 753,
+    "p99_ms": 753
+   },
+   "map_and_line_reads": 6999,
+   "people": {
+    "waiting": 72500,
+    "choosing": 30,
+    "seats_in_cart": 13744,
+    "ordered": 1180,
+    "left": 12546
+   },
+   "seats_free_on_the_map": 200
+  },
+  {
+   "seconds_from_opening": 637,
+   "joins": 0,
+   "let_in": 4,
+   "seat_requests": {
+    "held": 4,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 410,
+    "p95_ms": 417,
+    "p99_ms": 417
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 663,
+    "p95_ms": 691,
+    "p99_ms": 691
+   },
+   "map_and_line_reads": 3642,
+   "people": {
+    "waiting": 72495,
+    "choosing": 26,
+    "seats_in_cart": 13740,
+    "ordered": 1188,
+    "left": 12551
+   },
+   "seats_free_on_the_map": 185
+  },
+  {
+   "seconds_from_opening": 642,
+   "joins": 0,
+   "let_in": 9,
+   "seat_requests": {
+    "held": 3,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 420,
+    "p95_ms": 430,
+    "p99_ms": 430
+   },
+   "orders": 11,
+   "order_time": {
+    "half_within_ms": 650,
+    "p95_ms": 683,
+    "p99_ms": 683
+   },
+   "map_and_line_reads": 4322,
+   "people": {
+    "waiting": 72489,
+    "choosing": null,
+    "seats_in_cart": 13732,
+    "ordered": 1199,
+    "left": 12554
+   },
+   "seats_free_on_the_map": 185
+  },
+  {
+   "seconds_from_opening": 647,
+   "joins": 0,
+   "let_in": 1,
+   "seat_requests": {
+    "held": 3,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 415,
+    "p95_ms": 425,
+    "p99_ms": 425
+   },
+   "orders": 8,
+   "order_time": {
+    "half_within_ms": 666,
+    "p95_ms": 763,
+    "p99_ms": 763
+   },
+   "map_and_line_reads": 6537,
+   "people": {
+    "waiting": 72487,
+    "choosing": 22,
+    "seats_in_cart": 13726,
+    "ordered": 1207,
+    "left": 12558
+   },
+   "seats_free_on_the_map": 183
+  },
+  {
+   "seconds_from_opening": 652,
+   "joins": 0,
+   "let_in": 6,
+   "seat_requests": {
+    "held": 3,
+    "already_taken": 0
+   },
+   "seat_request_time": {
+    "half_within_ms": 414,
+    "p95_ms": 426,
+    "p99_ms": 426
+   },
+   "orders": 9,
+   "order_time": {
+    "half_within_ms": 667,
+    "p95_ms": 750,
+    "p99_ms": 750
+   },
+   "map_and_line_reads": 3858,
+   "people": {
+    "waiting": 72478,
+    "choosing": 28,
+    "seats_in_cart": 13719,
+    "ordered": 1216,
+    "left": 12559
+   },
+   "seats_free_on_the_map": 182
+  },
+  {
+   "seconds_from_opening": 657,
+   "joins": 0,
+   "let_in": 7,
+   "seat_requests": {
+    "held": 4,
+    "already_taken": 1
+   },
+   "seat_request_time": {
+    "half_within_ms": 416,
+    "p95_ms": 440,
+    "p99_ms": 440
+   },
+   "orders": 12,
+   "order_time": {
+    "half_within_ms": 655,
+    "p95_ms": 704,
+    "p99_ms": 704
+   },
+   "map_and_line_reads": 6756,
+   "people": {
+    "waiting": 72471,
+    "choosing": 29,
+    "seats_in_cart": 13710,
+    "ordered": 1228,
+    "left": 12562
+   },
+   "seats_free_on_the_map": 184
+  }
+ ]
+}

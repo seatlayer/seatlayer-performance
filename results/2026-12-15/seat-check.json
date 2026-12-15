@@ -1,0 +1,13 @@
+{
+ "schema": "seatlayer.seat-check.v1",
+ "checked_at": "2026-12-15T04:56:17Z",
+ "event_seats": 36000,
+ "free": 33119,
+ "in_a_cart": 0,
+ "sold": 2881,
+ "confirmed_orders": 1229,
+ "seats_in_confirmed_orders": 2881,
+ "seats_in_two_orders": 0,
+ "orders_without_seats": 0,
+ "sold_seats_shown_free": 0
+}

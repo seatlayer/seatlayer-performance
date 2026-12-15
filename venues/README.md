@@ -1,6 +1,6 @@
 # Synthetic venue fixtures
 
-Original stadium and arena layouts for repeatable SeatLayer performance testing.
+Original stadium and arena layouts for repeatable SeatLayer performance benchmarks.
 
 | Venue | Seats | Sections | Download |
 | --- | ---: | ---: | --- |

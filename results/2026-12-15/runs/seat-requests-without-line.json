@@ -1,0 +1,342 @@
+{
+ "schema": "seatlayer.seat-request-run.v1",
+ "started_at": "2026-12-15T04:20:36.723Z",
+ "event_seats": 36000,
+ "notes": [
+  "The steps that met the limit: 95% of seat requests answered within 1 second.",
+  "The first 20 seconds of the run were slower than the limit.",
+  "Times are for the whole request, as the load tool measured them."
+ ],
+ "steps": [
+  {
+   "seat_requests_per_second": 100,
+   "measured_per_second": 95,
+   "held_per_second": 72,
+   "already_taken_per_second": 22,
+   "half_within_ms": [
+    359,
+    692
+   ],
+   "p95_ms": [
+    692,
+    1838
+   ],
+   "server_errors": 0,
+   "time_outs": 0
+  },
+  {
+   "seat_requests_per_second": 200,
+   "measured_per_second": 195,
+   "held_per_second": 119,
+   "already_taken_per_second": 75,
+   "half_within_ms": [
+    357,
+    368
+   ],
+   "p95_ms": [
+    469,
+    741
+   ],
+   "server_errors": 0,
+   "time_outs": 0
+  },
+  {
+   "seat_requests_per_second": 300,
+   "measured_per_second": 295,
+   "held_per_second": 163,
+   "already_taken_per_second": 132,
+   "half_within_ms": [
+    377,
+    398
+   ],
+   "p95_ms": [
+    512,
+    761
+   ],
+   "server_errors": 0,
+   "time_outs": 0
+  },
+  {
+   "seat_requests_per_second": 400,
+   "measured_per_second": 396,
+   "held_per_second": 197,
+   "already_taken_per_second": 199,
+   "half_within_ms": [
+    409,
+    481
+   ],
+   "p95_ms": [
+    642,
+    857
+   ],
+   "server_errors": 0,
+   "time_outs": 0
+  }
+ ],
+ "rows": [
+  {
+   "at": "2026-12-15T04:20:42.142Z",
+   "step": 100,
+   "held": 299,
+   "already_taken": 32,
+   "released": 115,
+   "half_within_ms": 692,
+   "p95_ms": 1838,
+   "p99_ms": 2203,
+   "slowest_ms": 2433
+  },
+  {
+   "at": "2026-12-15T04:20:47.153Z",
+   "step": 100,
+   "held": 432,
+   "already_taken": 77,
+   "released": 206,
+   "half_within_ms": 399,
+   "p95_ms": 1293,
+   "p99_ms": 1637,
+   "slowest_ms": 3193
+  },
+  {
+   "at": "2026-12-15T04:20:52.171Z",
+   "step": 100,
+   "held": 387,
+   "already_taken": 113,
+   "released": 191,
+   "half_within_ms": 404,
+   "p95_ms": 1200,
+   "p99_ms": 1882,
+   "slowest_ms": 3172
+  },
+  {
+   "at": "2026-12-15T04:20:57.186Z",
+   "step": 100,
+   "held": 377,
+   "already_taken": 130,
+   "released": 194,
+   "half_within_ms": 364,
+   "p95_ms": 1132,
+   "p99_ms": 1636,
+   "slowest_ms": 2056
+  },
+  {
+   "at": "2026-12-15T04:21:02.207Z",
+   "step": 100,
+   "held": 325,
+   "already_taken": 171,
+   "released": 163,
+   "half_within_ms": 359,
+   "p95_ms": 716,
+   "p99_ms": 1462,
+   "slowest_ms": 1706
+  },
+  {
+   "at": "2026-12-15T04:21:07.221Z",
+   "step": 100,
+   "held": 354,
+   "already_taken": 151,
+   "released": 170,
+   "half_within_ms": 366,
+   "p95_ms": 692,
+   "p99_ms": 1497,
+   "slowest_ms": 1642
+  },
+  {
+   "at": "2026-12-15T04:21:12.241Z",
+   "step": 200,
+   "held": 578,
+   "already_taken": 279,
+   "released": 259,
+   "half_within_ms": 368,
+   "p95_ms": 741,
+   "p99_ms": 1500,
+   "slowest_ms": 2009
+  },
+  {
+   "at": "2026-12-15T04:21:17.260Z",
+   "step": 200,
+   "held": 623,
+   "already_taken": 371,
+   "released": 322,
+   "half_within_ms": 360,
+   "p95_ms": 538,
+   "p99_ms": 1433,
+   "slowest_ms": 1657
+  },
+  {
+   "at": "2026-12-15T04:21:22.281Z",
+   "step": 200,
+   "held": 617,
+   "already_taken": 391,
+   "released": 296,
+   "half_within_ms": 361,
+   "p95_ms": 698,
+   "p99_ms": 1502,
+   "slowest_ms": 1803
+  },
+  {
+   "at": "2026-12-15T04:21:27.302Z",
+   "step": 200,
+   "held": 594,
+   "already_taken": 401,
+   "released": 280,
+   "half_within_ms": 357,
+   "p95_ms": 516,
+   "p99_ms": 1412,
+   "slowest_ms": 1730
+  },
+  {
+   "at": "2026-12-15T04:21:32.324Z",
+   "step": 200,
+   "held": 565,
+   "already_taken": 434,
+   "released": 300,
+   "half_within_ms": 358,
+   "p95_ms": 469,
+   "p99_ms": 1266,
+   "slowest_ms": 2028
+  },
+  {
+   "at": "2026-12-15T04:21:37.348Z",
+   "step": 200,
+   "held": 604,
+   "already_taken": 385,
+   "released": 316,
+   "half_within_ms": 360,
+   "p95_ms": 477,
+   "p99_ms": 1366,
+   "slowest_ms": 1729
+  },
+  {
+   "at": "2026-12-15T04:21:42.365Z",
+   "step": 300,
+   "held": 812,
+   "already_taken": 550,
+   "released": 370,
+   "half_within_ms": 391,
+   "p95_ms": 656,
+   "p99_ms": 1442,
+   "slowest_ms": 1827
+  },
+  {
+   "at": "2026-12-15T04:21:47.387Z",
+   "step": 300,
+   "held": 852,
+   "already_taken": 646,
+   "released": 429,
+   "half_within_ms": 397,
+   "p95_ms": 624,
+   "p99_ms": 1497,
+   "slowest_ms": 1794
+  },
+  {
+   "at": "2026-12-15T04:21:52.406Z",
+   "step": 300,
+   "held": 803,
+   "already_taken": 658,
+   "released": 427,
+   "half_within_ms": 394,
+   "p95_ms": 557,
+   "p99_ms": 1427,
+   "slowest_ms": 1753
+  },
+  {
+   "at": "2026-12-15T04:21:57.425Z",
+   "step": 300,
+   "held": 842,
+   "already_taken": 709,
+   "released": 428,
+   "half_within_ms": 377,
+   "p95_ms": 589,
+   "p99_ms": 1364,
+   "slowest_ms": 2091
+  },
+  {
+   "at": "2026-12-15T04:22:02.441Z",
+   "step": 300,
+   "held": 773,
+   "already_taken": 719,
+   "released": 376,
+   "half_within_ms": 380,
+   "p95_ms": 512,
+   "p99_ms": 1131,
+   "slowest_ms": 1688
+  },
+  {
+   "at": "2026-12-15T04:22:07.464Z",
+   "step": 300,
+   "held": 817,
+   "already_taken": 669,
+   "released": 412,
+   "half_within_ms": 398,
+   "p95_ms": 761,
+   "p99_ms": 1321,
+   "slowest_ms": 1957
+  },
+  {
+   "at": "2026-12-15T04:22:12.480Z",
+   "step": 400,
+   "held": 987,
+   "already_taken": 865,
+   "released": 508,
+   "half_within_ms": 409,
+   "p95_ms": 642,
+   "p99_ms": 1453,
+   "slowest_ms": 2156
+  },
+  {
+   "at": "2026-12-15T04:22:17.500Z",
+   "step": 400,
+   "held": 1062,
+   "already_taken": 976,
+   "released": 512,
+   "half_within_ms": 448,
+   "p95_ms": 757,
+   "p99_ms": 1173,
+   "slowest_ms": 1948
+  },
+  {
+   "at": "2026-12-15T04:22:22.523Z",
+   "step": 400,
+   "held": 898,
+   "already_taken": 968,
+   "released": 462,
+   "half_within_ms": 431,
+   "p95_ms": 693,
+   "p99_ms": 796,
+   "slowest_ms": 2049
+  },
+  {
+   "at": "2026-12-15T04:22:27.544Z",
+   "step": 400,
+   "held": 1036,
+   "already_taken": 1063,
+   "released": 501,
+   "half_within_ms": 481,
+   "p95_ms": 775,
+   "p99_ms": 1181,
+   "slowest_ms": 2425
+  },
+  {
+   "at": "2026-12-15T04:22:32.567Z",
+   "step": 400,
+   "held": 965,
+   "already_taken": 1070,
+   "released": 462,
+   "half_within_ms": 433,
+   "p95_ms": 857,
+   "p99_ms": 1045,
+   "slowest_ms": 2114
+  },
+  {
+   "at": "2026-12-15T04:22:37.586Z",
+   "step": 400,
+   "held": 955,
+   "already_taken": 1026,
+   "released": 494,
+   "half_within_ms": 437,
+   "p95_ms": 660,
+   "p99_ms": 832,
+   "slowest_ms": 2166
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "schema": "seatlayer.draw-check.v1",
+ "joined_before_the_opening": 70183,
+ "joined_after_the_opening": 29817,
+ "let_in": 27525,
+ "let_in_who_joined_after_the_opening": 0,
+ "places_reached_but_not_let_in": 0,
+ "by_arrival": [
+  {
+   "arrived_seconds_after_the_first_buyer": "0 to 10",
+   "joined": 5825,
+   "let_in": 2326,
+   "share_let_in_percent": 39.9
+  },
+  {
+   "arrived_seconds_after_the_first_buyer": "10 to 20",
+   "joined": 5834,
+   "let_in": 2281,
+   "share_let_in_percent": 39.1
+  },
+  {
+   "arrived_seconds_after_the_first_buyer": "20 to 30",
+   "joined": 5839,
+   "let_in": 2325,
+   "share_let_in_percent": 39.8
+  },
+  {
+   "arrived_seconds_after_the_first_buyer": "30 to 40",
+   "joined": 5828,
+   "let_in": 2261,
+   "share_let_in_percent": 38.8
+  },
+  {
+   "arrived_seconds_after_the_first_buyer": "40 to 50",
+   "joined": 5835,
+   "let_in": 2260,
+   "share_let_in_percent": 38.7
+  },
+  {
+   "arrived_seconds_after_the_first_buyer": "50 to 60",
+   "joined": 5834,
+   "let_in": 2285,
+   "share_let_in_percent": 39.2
+  },
+  {
+   "arrived_seconds_after_the_first_buyer": "60 to 70",
+   "joined": 5831,
+   "let_in": 2276,
+   "share_let_in_percent": 39
+  },
+  {
+   "arrived_seconds_after_the_first_buyer": "70 to 80",
+   "joined": 5837,
+   "let_in": 2317,
+   "share_let_in_percent": 39.7
+  },
+  {
+   "arrived_seconds_after_the_first_buyer": "80 to 90",
+   "joined": 5830,
+   "let_in": 2241,
+   "share_let_in_percent": 38.4
+  },
+  {
+   "arrived_seconds_after_the_first_buyer": "90 to 100",
+   "joined": 5834,
+   "let_in": 2326,
+   "share_let_in_percent": 39.9
+  },
+  {
+   "arrived_seconds_after_the_first_buyer": "100 to 110",
+   "joined": 5832,
+   "let_in": 2280,
+   "share_let_in_percent": 39.1
+  },
+  {
+   "arrived_seconds_after_the_first_buyer": "110 to the opening",
+   "joined": 6024,
+   "let_in": 2347,
+   "share_let_in_percent": 39
+  }
+ ]
+}

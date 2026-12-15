@@ -17,7 +17,7 @@ Every virtual user polls availability; 30% also perform a seat inventory read; 5
 | 5,000 | 3,315 | 2 ms | 4 ms | 69.1 ms | 52.2 ms | 0 |
 | 10,000 | 3,552.7 | 4 ms | 9 ms | 2,265.7 ms | 2,312.0 ms | 0 |
 
-The 500, 2,000 and 5,000 rows are plateau stages of one staged run with 5-second ramps, 20-second plateaus and a 5-second ramp down; 128,150 HTTP requests completed with no HTTP failures, 4,362 successful holds and 130 refused holds. **The 10,000 row ran as its own test: a 120-second ramp to 10,000 virtual users, then a 120-second plateau**, with virtual users pinned at exactly 10,000 for every sample of the plateau window. Its plateau carried 390,795 requests, 12,977 accepted holds, 1,098 refused holds and 32 transport failures (0.0082%), all of them TCP connection resets on the loopback interface, on the release route, with no HTTP response and therefore no server error.
+The 500, 2,000 and 5,000 rows are plateau stages of one staged run with 5-second ramps, 20-second plateaus and a 5-second ramp down; 128,150 HTTP requests completed with no HTTP failures, 4,362 successful holds and 130 refused holds. **The 10,000 row ran on its own: a 120-second ramp to 10,000 virtual users, then a 120-second plateau**, with virtual users pinned at exactly 10,000 for every sample of the plateau window. Its plateau carried 390,795 requests, 12,977 accepted holds, 1,098 refused holds and 32 transport failures (0.0082%), all of them TCP connection resets on the loopback interface, on the release route, with no HTTP response and therefore no server error.
 
 Engine-side latency is the time the event engine took to process the request, measured at the engine boundary, excluding network. It stays in single-digit milliseconds at every stage. The HTTP p99 of roughly 2.3 seconds in the 10,000 row is a figure for this one-machine setup, not for the engine. The section [Engine time and whole-request time](#engine-time-and-whole-request-time) says what the run files show about it.
 
@@ -49,7 +49,7 @@ What they do not show is where on that machine the requests waited. It may have 
 
 So is 2.3 s normal for 10,000 buyers? It is not a figure for the service, in either direction. It is what this one-machine setup returned with 10,000 virtual buyers, after returning 52 ms with 5,000. A buyer on the deployed service does not wait behind a load tool on the same computer. A buyer does not see 9 ms either: a real request also crosses the network, the sign-in checks and the rate limiting, which this harness leaves out. What the 9 ms establishes is narrower: the part that decides who gets a seat was not the slow part at 10,000 buyers.
 
-The next round of this benchmark is that missing run: the same workload against a deployed service, with the load coming from separate machines, and whole-request time reported next to engine time.
+The [15 December 2026 benchmark](../2026-12-15/big-sale-benchmark.md) went further: 100,000 buyers for one event on a separate SeatLayer environment that runs the same software as the live service, with the load tool on a separate machine and times for the whole request.
 
 ## Live inventory updates
 
@@ -74,14 +74,14 @@ Zero missing deliveries, zero hold failures and zero unexpected disconnects at a
 | 100 | 200 | 238 ms | 1,087 ms | 1,169 ms | 0 |
 | 500 | 1,000 | 434 ms | 1,190 ms | 1,332 ms | 0 |
 
-Each client made one availability request followed by one seat inventory read. The bursts began 15 seconds apart. All 1,240 responses were HTTP 200. This is a short read burst, not sustained polling or a checkout test. The once-per-second virtual user gauge peaked at 399 during the configured 500-client scenario; configured clients do not imply that every handler executed simultaneously.
+Each client made one availability request followed by one seat inventory read. The bursts began 15 seconds apart. All 1,240 responses were HTTP 200. This is a short read burst, not sustained polling or a checkout run. The once-per-second virtual user gauge peaked at 399 during the configured 500-client scenario; configured clients do not imply that every handler executed simultaneously.
 
 ## Methodology and scope
 
 - Date: 18 September 2026. Event engine revisions: `93a1cd1f6e656ce3eb5dec16ec7c91fff758dfe2` for the 500 to 5,000 stages, the socket run and the API bursts; `8d4f28dc10aa92fd75c9904a92811205fafe5d34` for the 10,000-buyer run and the extended fan-out.
-- Mixed workload and socket tests ran in a local isolated event-engine harness on Node 24.16.0, k6 v2.2.0, macOS on arm64 with 11 CPUs and 18 GB RAM. The same workstation generated the load. Synthetic inventory: 12,000 seats, one event.
+- Mixed workload and socket runs used a local isolated event-engine harness on Node 24.16.0, k6 v2.2.0, macOS on arm64 with 11 CPUs and 18 GB RAM. The same workstation generated the load. Synthetic inventory: 12,000 seats, one event.
 - The harness runs real event-engine code with trusted access, no authentication, no rate limiting, no main-database or queue bindings and no tenant metadata. Seat inventory read responses return a byte count rather than the full inventory.
-- The public API read test used the deployed development service and an existing small fixture whose seat inventory read response was 138 bytes. It exercised public routes and database access. It did not reproduce a 12,000-seat payload or validate writes.
+- The public API read run used the deployed development service and an existing small fixture whose seat inventory read response was 138 bytes. It exercised public routes and database access. It did not reproduce a 12,000-seat payload or validate writes.
 - Engine-side latency is elapsed time, not CPU time. HTTP timing excludes initial connection setup. Plateau percentiles use nearest rank over the steady window; k6 run summaries cover whole runs including ramps, so their percentiles differ. Combined API percentiles use k6 interpolation.
 
 ## What this does and does not show
