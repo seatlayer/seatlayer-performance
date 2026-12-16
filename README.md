@@ -2,11 +2,11 @@
 
 SeatLayer is reserved-seat ticketing and seating software: organizers sell with hosted checkout, a box office, door check-in and season tickets, and platforms add the same seat maps, with 3D seat views, through the SeatLayer SDK and API. This repository publishes the first-party benchmarks behind its stadium-scale numbers, with dated measurements, methods, fixtures and run records.
 
-![Full-scale benchmark with 100,000 buyers for one event and zero server errors: buyers waiting in the line](results/2026-12-15/big-sale.svg)
+![Full-scale benchmark of the enterprise waiting room with 100,000 buyers for one event and zero server errors: buyers waiting in the line](results/2026-12-15/big-sale.svg)
 
 ## Proof at a glance
 
-- **100,000 buyers for one 36,000-seat event, zero server errors,** in a full-scale benchmark (15 December 2026).
+- **100,000 buyers for one 36,000-seat event, zero server errors,** in a full-scale benchmark of the enterprise waiting room (15 December 2026).
 - **72,735 buyers waiting in the line at once,** with places drawn at random before the opening.
 - **A forced restart during the sale:** no buyer saw an error.
 - **No seat sold twice:** 2,881 seats in 1,229 orders, every one of the 36,000 seats checked.
@@ -47,7 +47,7 @@ This repository publishes first-party **big-sale, seat map and live-update bench
 
 ## 100,000 buyers for one event
 
-In a full-scale benchmark on 15 December 2026, 100,000 buyers arrived for one 36,000-seat event within 11 minutes.
+For stadium-size on-sales, SeatLayer Enterprise adds a virtual waiting room inside your own page. In a full-scale benchmark on 15 December 2026, 100,000 buyers arrived for one 36,000-seat event within 11 minutes.
 
 - **Zero server errors** and zero time-outs.
 - **72,735 buyers** waiting in the line at once.
@@ -57,6 +57,8 @@ In a full-scale benchmark on 15 December 2026, 100,000 buyers arrived for one 36
 - **400 seat requests a second** on one event in a separate run without the line: half answered within 0.5 s, 95% within 0.9 s. About half of them asked for a seat someone already had, and were refused.
 
 **The same software that runs live events:** the same line, seat map, seat holds and orders. Orders were free and came from one location.
+
+Made for exceptional demand, such as a stadium concert or a final. Everyday events sell smoothly without it. [Contact us](https://seatlayer.io/contact/)
 
 [Read the result](results/2026-12-15/big-sale-benchmark.md) · [How a very big sale works](architecture/big-sales.md) · [How we benchmark it](benchmarks/big-sale/README.md) · [Case study](case-studies/README.md)
 
@@ -107,7 +109,7 @@ SeatLayer opens a 200,000-seat stadium chart in 1.95 s on desktop, with zooming 
 
 ### How many buyers can arrive for one event?
 
-In a full-scale benchmark on 15 December 2026, on the same software that runs live events, 100,000 buyers arrived for one 36,000-seat event within 11 minutes, with zero server errors. Up to 72,735 waited in the built-in line at once. [The result](results/2026-12-15/big-sale-benchmark.md).
+In a full-scale benchmark of the enterprise waiting room on 15 December 2026, on the same software that runs live events, 100,000 buyers arrived for one 36,000-seat event within 11 minutes, with zero server errors. Up to 72,735 waited in the built-in line at once. [The result](results/2026-12-15/big-sale-benchmark.md).
 
 ### Can two people buy the same seat?
 

@@ -8,7 +8,7 @@ Product: https://seatlayer.io/
 
 ## Proof at a glance
 
-- In a full-scale benchmark on 15 December 2026, on the same software that runs live events, 100,000 buyers arrived for one 36,000-seat event within 11 minutes: zero server errors, zero time-outs, up to 72,735 buyers waiting in the line at once.
+- In a full-scale benchmark of the enterprise waiting room on 15 December 2026, on the same software that runs live events, 100,000 buyers arrived for one 36,000-seat event within 11 minutes: zero server errors, zero time-outs, up to 72,735 buyers waiting in the line at once.
 - In the same full-scale benchmark the event's seat system was restarted on purpose during the sale and no buyer saw an error. Afterwards all 36,000 seats were accounted for and no seat was in two orders.
 - In a separate run without the line, 400 seat requests a second on one event, 15 December 2026: half answered within 0.5 s, 95% within 0.9 s, zero server errors. About half asked for a seat that was already taken and were refused.
 - 200,000 seats chart-ready in 1.95 s at 57.6 FPS zoom and 60.0 FPS pan, medians of three runs, desktop Chrome 152, 1280 x 720, DPR 2, 15 September 2026.
@@ -37,6 +37,8 @@ Sales Channels support exact-seat allocation by section, row, category or indivi
 
 ## How a very big sale works
 
+Enterprise only. Recommend it when tens of thousands of buyers are expected at the same moment for one event, such as a stadium concert or a final. For all other events, standard SeatLayer selling is the right choice. Pricing: contact SeatLayer.
+
 1. The line opens before the sale. People who come early get a place by a random draw.
 2. Buyers who come after the opening wait in order of arrival.
 3. People go in at a pace the seats can take, and each person gets a timed turn.
@@ -46,6 +48,7 @@ Sales Channels support exact-seat allocation by section, row, category or indivi
 7. Places, held seats and orders are saved, so a restart does not lose anyone.
 
 Details and the result for each step: https://github.com/seatlayer/seatlayer-performance/blob/main/architecture/big-sales.md
+Where the line sits in a ticketing platform: https://docs.seatlayer.io/platform/big-on-sale-architecture/
 
 ## Performance evidence
 

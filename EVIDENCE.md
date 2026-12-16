@@ -31,7 +31,7 @@ Buyer links, partner operating access and read-only report links serve different
 
 ## What the 100,000-buyer result establishes
 
-The [15 December benchmark](results/2026-12-15/big-sale-benchmark.md) sent 100,000 buyers to one 36,000-seat event within 11 minutes, through the waiting line, on a separate SeatLayer environment that runs the same software as the live service. It measured joining, waiting, getting a turn, holding seats and ordering, with a forced restart during the sale and a check of every seat afterwards. A separate run without the line measured up to 400 seat requests a second on one event.
+The [15 December benchmark](results/2026-12-15/big-sale-benchmark.md) sent 100,000 buyers to one 36,000-seat event within 11 minutes, through the enterprise waiting room, on a separate SeatLayer environment that runs the same software as the live service. It measured joining, waiting, getting a turn, holding seats and ordering, with a forced restart during the sale and a check of every seat afterwards. A separate run without the line measured up to 400 seat requests a second on one event.
 
 The buyers were [created by a load tool](benchmarks/big-sale/README.md) from one location. Orders were free. The result does not cover payments, live seat updates to open pages, or a sell-out, and it is not a promise of the same times for every event.
 
